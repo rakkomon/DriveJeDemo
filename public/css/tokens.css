@@ -1,0 +1,26 @@
+:root {
+  --amber: #F5C518;
+  --amber-active: #FFC93C;
+  --amber-tint: #FDF6E3;
+  --green: #16A34A;
+  --green-tint: #E8F8EF;
+  --ink: #111214;
+  --secondary: #6B7280;
+  --tertiary: #9CA3AF;
+  --surface: #FFFFFF;
+  --bg: #F7F7F8;
+  --border: #EDEDEF;
+  --danger: #DC2626;
+  --danger-tint: #FEF2F2;
+  --radius-card: 16px;
+  --radius-image: 12px;
+  --radius-pill: 999px;
+  --radius-rail: 14px;
+  --shadow-card: 0 1px 3px rgba(17, 18, 20, .06);
+  --font-system: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --type-page-title: 700 22px/1.3 var(--font-system);
+  --type-card-name: 700 17px/1.35 var(--font-system);
+  --type-body: 400 15px/1.5 var(--font-system);
+  --type-meta: 400 13px/1.45 var(--font-system);
+  --type-label: 500 11px/1.4 var(--font-system);
+}

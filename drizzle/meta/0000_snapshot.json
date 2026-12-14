@@ -1,0 +1,899 @@
+{
+  "id": "cb99b937-9540-40d7-8352-64bd9362c25b",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "version": "7",
+  "dialect": "postgresql",
+  "tables": {
+    "public.academies": {
+      "name": "academies",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "city": {
+          "name": "city",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "state": {
+          "name": "state",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "description": {
+          "name": "description",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "license_types": {
+          "name": "license_types",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "hero_image": {
+          "name": "hero_image",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "badge_tag": {
+          "name": "badge_tag",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": false
+        },
+        "is_verified": {
+          "name": "is_verified",
+          "type": "boolean",
+          "primaryKey": false,
+          "notNull": true,
+          "default": false
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "price_min_sen": {
+          "name": "price_min_sen",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "price_max_sen": {
+          "name": "price_max_sen",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rating_avg": {
+          "name": "rating_avg",
+          "type": "numeric(2, 1)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rating_count": {
+          "name": "rating_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "pass_rate_pct": {
+          "name": "pass_rate_pct",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "years_operating": {
+          "name": "years_operating",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "students_trained": {
+          "name": "students_trained",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "days_to_first_lesson": {
+          "name": "days_to_first_lesson",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "academies_city_idx": {
+          "name": "academies_city_idx",
+          "columns": [
+            {
+              "expression": "city",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "academies_license_types_idx": {
+          "name": "academies_license_types_idx",
+          "columns": [
+            {
+              "expression": "license_types",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "gin",
+          "with": {}
+        },
+        "academies_rating_idx": {
+          "name": "academies_rating_idx",
+          "columns": [
+            {
+              "expression": "rating_avg",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "academies_created_at_idx": {
+          "name": "academies_created_at_idx",
+          "columns": [
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "academies_name_length": {
+          "name": "academies_name_length",
+          "value": "char_length(btrim(\"academies\".\"name\")) BETWEEN 1 AND 160"
+        },
+        "academies_city_length": {
+          "name": "academies_city_length",
+          "value": "char_length(btrim(\"academies\".\"city\")) BETWEEN 1 AND 100"
+        },
+        "academies_state_length": {
+          "name": "academies_state_length",
+          "value": "char_length(btrim(\"academies\".\"state\")) BETWEEN 1 AND 100"
+        },
+        "academies_description_not_empty": {
+          "name": "academies_description_not_empty",
+          "value": "char_length(btrim(\"academies\".\"description\")) > 0"
+        },
+        "academies_license_types_valid": {
+          "name": "academies_license_types_valid",
+          "value": "cardinality(\"academies\".\"license_types\") > 0 AND \"academies\".\"license_types\" <@ ARRAY['PDL', 'CDL', 'Moto']::text[]"
+        },
+        "academies_hero_image_local": {
+          "name": "academies_hero_image_local",
+          "value": "\"academies\".\"hero_image\" LIKE '/assets/%'"
+        },
+        "academies_badge_tag_valid": {
+          "name": "academies_badge_tag_valid",
+          "value": "\"academies\".\"badge_tag\" IS NULL OR \"academies\".\"badge_tag\" IN ('popular', 'top_rated', 'best_price')"
+        },
+        "academies_price_min_nonnegative": {
+          "name": "academies_price_min_nonnegative",
+          "value": "\"academies\".\"price_min_sen\" >= 0"
+        },
+        "academies_price_max_nonnegative": {
+          "name": "academies_price_max_nonnegative",
+          "value": "\"academies\".\"price_max_sen\" >= 0"
+        },
+        "academies_price_range_valid": {
+          "name": "academies_price_range_valid",
+          "value": "\"academies\".\"price_min_sen\" <= \"academies\".\"price_max_sen\""
+        },
+        "academies_rating_avg_valid": {
+          "name": "academies_rating_avg_valid",
+          "value": "\"academies\".\"rating_avg\" BETWEEN 0.0 AND 5.0"
+        },
+        "academies_rating_count_nonnegative": {
+          "name": "academies_rating_count_nonnegative",
+          "value": "\"academies\".\"rating_count\" >= 0"
+        },
+        "academies_pass_rate_valid": {
+          "name": "academies_pass_rate_valid",
+          "value": "\"academies\".\"pass_rate_pct\" BETWEEN 0 AND 100"
+        },
+        "academies_years_operating_nonnegative": {
+          "name": "academies_years_operating_nonnegative",
+          "value": "\"academies\".\"years_operating\" >= 0"
+        },
+        "academies_students_trained_nonnegative": {
+          "name": "academies_students_trained_nonnegative",
+          "value": "\"academies\".\"students_trained\" >= 0"
+        },
+        "academies_days_to_first_lesson_nonnegative": {
+          "name": "academies_days_to_first_lesson_nonnegative",
+          "value": "\"academies\".\"days_to_first_lesson\" >= 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.academy_users": {
+      "name": "academy_users",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "academy_id": {
+          "name": "academy_id",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "password_hash": {
+          "name": "password_hash",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "academy_users_email_unique": {
+          "name": "academy_users_email_unique",
+          "columns": [
+            {
+              "expression": "email",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": true,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "academy_users_academy_idx": {
+          "name": "academy_users_academy_idx",
+          "columns": [
+            {
+              "expression": "academy_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "academy_users_academy_id_academies_id_fk": {
+          "name": "academy_users_academy_id_academies_id_fk",
+          "tableFrom": "academy_users",
+          "tableTo": "academies",
+          "columnsFrom": [
+            "academy_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "academy_users_email_normalized": {
+          "name": "academy_users_email_normalized",
+          "value": "char_length(\"academy_users\".\"email\") <= 320 AND \"academy_users\".\"email\" = lower(btrim(\"academy_users\".\"email\")) AND position('@' IN \"academy_users\".\"email\") > 1"
+        },
+        "academy_users_password_argon2id": {
+          "name": "academy_users_password_argon2id",
+          "value": "\"academy_users\".\"password_hash\" LIKE '$argon2id$%'"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.bookings": {
+      "name": "bookings",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "uuid",
+          "primaryKey": true,
+          "notNull": true,
+          "default": "gen_random_uuid()"
+        },
+        "academy_id": {
+          "name": "academy_id",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "month": {
+          "name": "month",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "student_name": {
+          "name": "student_name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "phone": {
+          "name": "phone",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "email": {
+          "name": "email",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "license_type": {
+          "name": "license_type",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "transmission": {
+          "name": "transmission",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "status": {
+          "name": "status",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "'pending'"
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {
+        "bookings_academy_month_status_idx": {
+          "name": "bookings_academy_month_status_idx",
+          "columns": [
+            {
+              "expression": "academy_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "month",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "status",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "bookings_academy_created_idx": {
+          "name": "bookings_academy_created_idx",
+          "columns": [
+            {
+              "expression": "academy_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "created_at",
+              "isExpression": false,
+              "asc": false,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "bookings_phone_idx": {
+          "name": "bookings_phone_idx",
+          "columns": [
+            {
+              "expression": "phone",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "bookings_email_idx": {
+          "name": "bookings_email_idx",
+          "columns": [
+            {
+              "expression": "email",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "bookings_academy_id_academies_id_fk": {
+          "name": "bookings_academy_id_academies_id_fk",
+          "tableFrom": "bookings",
+          "tableTo": "academies",
+          "columnsFrom": [
+            "academy_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "restrict",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "bookings_month_first_day": {
+          "name": "bookings_month_first_day",
+          "value": "\"bookings\".\"month\" = date_trunc('month', \"bookings\".\"month\")::date"
+        },
+        "bookings_student_name_length": {
+          "name": "bookings_student_name_length",
+          "value": "char_length(btrim(\"bookings\".\"student_name\")) BETWEEN 1 AND 120"
+        },
+        "bookings_phone_normalized": {
+          "name": "bookings_phone_normalized",
+          "value": "\"bookings\".\"phone\" ~ '^\\+?[0-9]{8,15}$'"
+        },
+        "bookings_email_normalized": {
+          "name": "bookings_email_normalized",
+          "value": "char_length(\"bookings\".\"email\") <= 320 AND \"bookings\".\"email\" = lower(btrim(\"bookings\".\"email\")) AND position('@' IN \"bookings\".\"email\") > 1"
+        },
+        "bookings_license_type_valid": {
+          "name": "bookings_license_type_valid",
+          "value": "\"bookings\".\"license_type\" IN ('PDL', 'CDL', 'Moto')"
+        },
+        "bookings_transmission_valid": {
+          "name": "bookings_transmission_valid",
+          "value": "\"bookings\".\"transmission\" IN ('AUTO', 'MANUAL')"
+        },
+        "bookings_status_valid": {
+          "name": "bookings_status_valid",
+          "value": "\"bookings\".\"status\" IN ('pending', 'confirmed', 'rejected', 'cancelled')"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.instructors": {
+      "name": "instructors",
+      "schema": "",
+      "columns": {
+        "id": {
+          "name": "id",
+          "type": "bigserial",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "academy_id": {
+          "name": "academy_id",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "name": {
+          "name": "name",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "initials": {
+          "name": "initials",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rating_avg": {
+          "name": "rating_avg",
+          "type": "numeric(2, 1)",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "rating_count": {
+          "name": "rating_count",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "years": {
+          "name": "years",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "languages": {
+          "name": "languages",
+          "type": "text[]",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "sort_order": {
+          "name": "sort_order",
+          "type": "smallint",
+          "primaryKey": false,
+          "notNull": true,
+          "default": 0
+        }
+      },
+      "indexes": {
+        "instructors_academy_order_idx": {
+          "name": "instructors_academy_order_idx",
+          "columns": [
+            {
+              "expression": "academy_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "sort_order",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            },
+            {
+              "expression": "id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "instructors_academy_id_academies_id_fk": {
+          "name": "instructors_academy_id_academies_id_fk",
+          "tableFrom": "instructors",
+          "tableTo": "academies",
+          "columnsFrom": [
+            "academy_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "instructors_name_length": {
+          "name": "instructors_name_length",
+          "value": "char_length(btrim(\"instructors\".\"name\")) BETWEEN 1 AND 120"
+        },
+        "instructors_initials_length": {
+          "name": "instructors_initials_length",
+          "value": "char_length(btrim(\"instructors\".\"initials\")) BETWEEN 1 AND 4"
+        },
+        "instructors_rating_avg_valid": {
+          "name": "instructors_rating_avg_valid",
+          "value": "\"instructors\".\"rating_avg\" BETWEEN 0.0 AND 5.0"
+        },
+        "instructors_rating_count_nonnegative": {
+          "name": "instructors_rating_count_nonnegative",
+          "value": "\"instructors\".\"rating_count\" >= 0"
+        },
+        "instructors_years_nonnegative": {
+          "name": "instructors_years_nonnegative",
+          "value": "\"instructors\".\"years\" >= 0"
+        },
+        "instructors_languages_not_empty": {
+          "name": "instructors_languages_not_empty",
+          "value": "cardinality(\"instructors\".\"languages\") > 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.monthly_slots": {
+      "name": "monthly_slots",
+      "schema": "",
+      "columns": {
+        "academy_id": {
+          "name": "academy_id",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "month": {
+          "name": "month",
+          "type": "date",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "capacity": {
+          "name": "capacity",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "updated_at": {
+          "name": "updated_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        }
+      },
+      "indexes": {},
+      "foreignKeys": {
+        "monthly_slots_academy_id_academies_id_fk": {
+          "name": "monthly_slots_academy_id_academies_id_fk",
+          "tableFrom": "monthly_slots",
+          "tableTo": "academies",
+          "columnsFrom": [
+            "academy_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {
+        "monthly_slots_pkey": {
+          "name": "monthly_slots_pkey",
+          "columns": [
+            "academy_id",
+            "month"
+          ]
+        }
+      },
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "monthly_slots_month_first_day": {
+          "name": "monthly_slots_month_first_day",
+          "value": "\"monthly_slots\".\"month\" = date_trunc('month', \"monthly_slots\".\"month\")::date"
+        },
+        "monthly_slots_capacity_nonnegative": {
+          "name": "monthly_slots_capacity_nonnegative",
+          "value": "\"monthly_slots\".\"capacity\" >= 0"
+        }
+      },
+      "isRLSEnabled": false
+    },
+    "public.sessions": {
+      "name": "sessions",
+      "schema": "",
+      "columns": {
+        "token_hash": {
+          "name": "token_hash",
+          "type": "char(64)",
+          "primaryKey": true,
+          "notNull": true
+        },
+        "academy_user_id": {
+          "name": "academy_user_id",
+          "type": "bigint",
+          "primaryKey": false,
+          "notNull": true
+        },
+        "created_at": {
+          "name": "created_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true,
+          "default": "now()"
+        },
+        "expires_at": {
+          "name": "expires_at",
+          "type": "timestamp with time zone",
+          "primaryKey": false,
+          "notNull": true
+        }
+      },
+      "indexes": {
+        "sessions_user_idx": {
+          "name": "sessions_user_idx",
+          "columns": [
+            {
+              "expression": "academy_user_id",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        },
+        "sessions_expires_idx": {
+          "name": "sessions_expires_idx",
+          "columns": [
+            {
+              "expression": "expires_at",
+              "isExpression": false,
+              "asc": true,
+              "nulls": "last"
+            }
+          ],
+          "isUnique": false,
+          "concurrently": false,
+          "method": "btree",
+          "with": {}
+        }
+      },
+      "foreignKeys": {
+        "sessions_academy_user_id_academy_users_id_fk": {
+          "name": "sessions_academy_user_id_academy_users_id_fk",
+          "tableFrom": "sessions",
+          "tableTo": "academy_users",
+          "columnsFrom": [
+            "academy_user_id"
+          ],
+          "columnsTo": [
+            "id"
+          ],
+          "onDelete": "cascade",
+          "onUpdate": "no action"
+        }
+      },
+      "compositePrimaryKeys": {},
+      "uniqueConstraints": {},
+      "policies": {},
+      "checkConstraints": {
+        "sessions_token_hash_hex": {
+          "name": "sessions_token_hash_hex",
+          "value": "\"sessions\".\"token_hash\" ~ '^[0-9a-f]{64}$'"
+        },
+        "sessions_expiry_after_creation": {
+          "name": "sessions_expiry_after_creation",
+          "value": "\"sessions\".\"expires_at\" > \"sessions\".\"created_at\""
+        }
+      },
+      "isRLSEnabled": false
+    }
+  },
+  "enums": {},
+  "schemas": {},
+  "sequences": {},
+  "roles": {},
+  "policies": {},
+  "views": {},
+  "_meta": {
+    "columns": {},
+    "schemas": {},
+    "tables": {}
+  }
+}
