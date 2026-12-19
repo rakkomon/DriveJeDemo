@@ -1,0 +1,307 @@
+{
+  "lessons": [
+    {
+      "title": "Asas etika pemandu",
+      "body": "Pemanduan selamat menggabungkan pengetahuan (kognitif), kemahiran memandu (psikomotor) dan nilai murni (afektif). Mengetahui peraturan sahaja belum mencukupi. Calon juga perlu mengamalkannya dengan tenang, sabar, berdisiplin dan bertolak ansur.",
+      "source": "100 · §1–2"
+    },
+    {
+      "title": "Integriti, pengaruh & antirasuah",
+      "body": "Urusan lesen perlu dilakukan secara jujur dan telus. Jangan menawarkan ganjaran untuk menjamin kelulusan atau menggunakan hubungan untuk menekan pihak yang mengendalikan proses. Kenali enam bentuk rasuah: transactive, extortive, defensive, investive, nepotisme dan autogenic. Bezakan persetujuan suapan, ugutan, bayaran untuk perlindungan atau kelulusan, bayaran untuk balasan masa hadapan, penyalahgunaan kedudukan untuk kepentingan tertentu, dan rasuah yang menjadi kebiasaan.",
+      "source": "100, 103 · §2.1–2.2, §2.9 / Rajah 5"
+    },
+    {
+      "title": "Undang-undang & keselamatan",
+      "body": "Patuhi peraturan jalan raya dan fahami tujuannya: membudayakan pemanduan selamat. Pemanduan berhemah menjaga keselamatan diri, kenderaan dan pengguna lain. Kecuaian boleh menyebabkan kecederaan, kematian serta kerugian masa dan wang.",
+      "source": "101 · §2.3–2.4"
+    },
+    {
+      "title": "Dadah, alkohol & bahan larangan",
+      "body": "Bahagian ini menerangkan larangan sepanjang proses mendapatkan lesen: penglibatan secara langsung atau tidak langsung dalam pengedaran dadah, penggunaan dadah, serta memiliki, menjual, mengedar atau meminum minuman keras. Terdapat pengecualian penggunaan dadah bagi tujuan perubatan yang ditetapkan oleh pengamal perubatan berdaftar. Pengecualian itu bukan kenyataan bahawa semua ubat membolehkan seseorang memandu dengan selamat.",
+      "source": "101 · §2.5"
+    },
+    {
+      "title": "Kehadiran & penampilan",
+      "body": "Hadir latihan dan ujian pada masa serta tempat ditetapkan, kecuali dengan kebenaran awal institut. Jangan mengesahkan kehadiran orang lain, menyamar atau meminta orang menggantikan diri. Masalah sistem dalam talian tidak menjadikan pengesahan bagi pihak orang lain dibenarkan. Pakaian hendaklah kemas, sesuai, sopan dan mematuhi peraturan latihan serta ujian.",
+      "source": "101–102 · §2.6–2.7"
+    },
+    {
+      "title": "Hormat & batas pergaulan",
+      "body": "Jaga kehormatan ketika berurusan dengan calon lain, pengajar dan pegawai. Gangguan seksual tidak terhad kepada sentuhan: ia boleh berlaku melalui kata-kata, tulisan, visual, tingkah laku bukan lisan atau perbuatan lain yang menyebabkan seseorang tersinggung, terhina atau terancam.",
+      "source": "102 · §2.8"
+    }
+  ],
+  "questions": [
+    {
+      "id": "bab2-practice-1",
+      "topic": "Kod Etika",
+      "question": "Amir tahu semua peraturan jalan raya dan mahir mengawal keretanya, tetapi mudah naik angin apabila terpaksa memberi laluan kepada kenderaan lain. Aspek manakah yang paling perlu diperbaiki?",
+      "options": [
+        "Kognitif — pengetahuan tentang peraturan",
+        "Psikomotor — kemahiran mengawal kenderaan",
+        "Afektif — nilai dan sikap ketika memandu",
+        "Pengetahuan tentang proses pendaftaran lesen"
+      ],
+      "correct": 2,
+      "explanation": "Pengetahuan dan kemahiran sahaja tidak memadai. Sikap sabar dan bertolak ansur tergolong dalam aspek afektif.",
+      "context": [
+        "Ketiga-tiga aspek ini bekerja bersama. Amir sudah kukuh dari segi kognitif kerana dia tahu peraturan, dan kukuh dari segi psikomotor kerana dia boleh mengawal kereta. Yang tinggal ialah afektif.",
+        "Inilah sebabnya Kod Etika tidak berhenti pada pengetahuan. Seseorang yang tahu peraturan tetapi memandu dengan marah masih berbahaya di jalan raya — dan itu bukan pemanduan selamat."
+      ],
+      "source": "100 §1"
+    },
+    {
+      "id": "bab2-practice-2",
+      "topic": "Kod Etika",
+      "question": "Kod Etika menetapkan satu tahap piawaian yang menggabungkan tiga perkara. Apakah ketiga-tiganya?",
+      "options": [
+        "Pengetahuan, kemahiran memandu dan nilai murni",
+        "Umur, kesihatan dan tempoh latihan",
+        "Kelajuan, jarak dan masa tindak balas",
+        "Lesen, insurans dan cukai jalan"
+      ],
+      "correct": 0,
+      "explanation": "Kod Etika menggabungkan pengetahuan (kognitif), kemahiran memandu (psikomotor) dan amalan nilai murni (afektif).",
+      "context": [
+        "Pilihan lain menyenaraikan perkara yang memang wujud dalam kurikulum KPP, tetapi bukan dalam takrifan Kod Etika.",
+        "Umur dan kesihatan ialah syarat kelayakan permohonan lesen (Bab 1). Kelajuan dan jarak ialah teori pemanduan berhemah (Bab 3). Kod Etika khusus tentang piawaian diri calon."
+      ],
+      "source": "100 §1"
+    },
+    {
+      "id": "bab2-practice-3",
+      "topic": "Integriti",
+      "question": "Seseorang menawarkan jaminan lulus kepada calon jika calon memberikan sedikit ganjaran kepada pengajar. Apakah tindakan yang betul?",
+      "options": [
+        "Tolak sepenuhnya — ganjaran sebagai jaminan lulus adalah dilarang",
+        "Terima jika jumlahnya kecil dan diberi secara sukarela",
+        "Berikan selepas keputusan ujian diumumkan",
+        "Minta jaminan itu dinyatakan secara bertulis dahulu"
+      ],
+      "correct": 0,
+      "explanation": "Tiada sebarang ganjaran boleh diberikan kepada pengajar, pegawai atau pihak berkepentingan sebagai jaminan lulus.",
+      "context": [
+        "Perhatikan bahawa jumlah, masa pemberian dan cara pemberian tidak mengubah apa-apa. Larangan itu terhadap perbuatan memberi ganjaran sebagai jaminan lulus, bukan terhadap jumlahnya.",
+        "Memberi selepas keputusan diumumkan juga tidak menyelamatkan keadaan — niat asalnya tetap jaminan lulus. Jika dua pihak bersetuju memberi dan menerima suapan, unsur persetujuan itu sepadan dengan transactive."
+      ],
+      "source": "100 §2.1(b)"
+    },
+    {
+      "id": "bab2-practice-4",
+      "topic": "Pengaruh",
+      "question": "Seorang calon meminta saudaranya yang berpengaruh menekan pegawai supaya menyokong permohonan lesennya. Tiada wang bertukar tangan. Mengapa tindakan ini masih salah?",
+      "options": [
+        "Penggunaan pengaruh atau tekanan luar dalam proses lesen adalah dilarang",
+        "Ia salah hanya jika wang turut diberikan",
+        "Ia dibenarkan kerana saudara itu tidak bekerja dengan JPJ",
+        "Ia dibenarkan jika calon sudah cukup berlatih"
+      ],
+      "correct": 0,
+      "explanation": "Larangan menggunakan pengaruh atau tekanan luar berdiri sendiri. Ketiadaan bayaran tidak menjadikannya dibenarkan.",
+      "context": [
+        "Ramai calon menganggap rasuah bermaksud wang. Memberi ganjaran dan menggunakan pengaruh atau tekanan ialah dua perbuatan yang berbeza; kedua-duanya perlu dielakkan.",
+        "Sebab pemisahan itu penting — tekanan tanpa bayaran tetap merosakkan keadilan proses. Calon lain yang tiada saudara berpengaruh tidak sepatutnya berada pada kedudukan yang lebih rendah."
+      ],
+      "source": "100 §2.2"
+    },
+    {
+      "id": "bab2-practice-5",
+      "topic": "Undang-undang",
+      "question": "Apakah tujuan utama calon memahami dan mematuhi undang-undang jalan raya?",
+      "options": [
+        "Menghafal istilah supaya lulus ujian teori",
+        "Meningkatkan kesedaran keselamatan dan membudayakan peraturan dalam pemanduan selamat",
+        "Membolehkan calon menilai bila peraturan boleh diabaikan",
+        "Memendekkan tempoh latihan di institut"
+      ],
+      "correct": 1,
+      "explanation": "Pematuhan bertujuan meningkatkan tahap kesedaran mengenai kepentingan keselamatan jalan raya serta membudayakan peraturan dalam konteks pemanduan selamat.",
+      "context": [
+        "Perkataan penting di sini ialah membudayakan. Pematuhan perlu menjadi kebiasaan selepas mendapat lesen, bukan hafalan untuk satu hari peperiksaan.",
+        "Itulah bezanya antara pemandu yang berhenti di lampu merah kerana takut saman, dan pemandu yang berhenti kerana faham risikonya."
+      ],
+      "source": "101 §2.3"
+    },
+    {
+      "id": "bab2-practice-6",
+      "topic": "Keselamatan",
+      "question": "Selain mematuhi pemanduan berhemah, apakah satu lagi tuntutan yang dinyatakan di bawah Keselamatan dan Pemanduan Berhemah?",
+      "options": [
+        "Memandu pada kelajuan tetap sepanjang masa",
+        "Membawa penumpang hanya jika perlu",
+        "Tidak berkelakuan cuai sehingga membahayakan diri dan pengguna jalan raya lain",
+        "Menggunakan jalan utama sahaja"
+      ],
+      "correct": 2,
+      "explanation": "Calon juga tidak boleh berkelakuan cuai semasa memandu sehingga boleh membahayakan keselamatan diri dan pengguna jalan raya yang lain.",
+      "context": [
+        "Bahagian ini mempunyai dua bahagian. Yang pertama positif — jaga keselamatan diri, kenderaan dan pemandu lain untuk mengelakkan kemalangan.",
+        "Yang kedua negatif — jangan cuai. Kecuaian disebut secara berasingan kerana seseorang boleh mematuhi setiap peraturan secara teknikal namun masih cuai, contohnya memandu sambil hilang tumpuan.",
+        "Kerugian yang disebut bukan sahaja kecederaan dan kematian, tetapi juga kerugian masa dan wang ringgit kepada semua pihak yang terlibat."
+      ],
+      "source": "101 §2.4"
+    },
+    {
+      "id": "bab2-practice-7",
+      "topic": "Bahan larangan",
+      "question": "Apakah syarat pengecualian penggunaan dadah bagi tujuan perubatan?",
+      "options": [
+        "Jika calon berasa sihat dan mampu memandu",
+        "Jika ubat itu dibeli di farmasi berlesen",
+        "Bagi maksud perubatan sebagaimana ditetapkan oleh pengamal perubatan yang didaftarkan di bawah Akta Perubatan 1971",
+        "Jika ubat itu diambil lebih 24 jam sebelum memandu"
+      ],
+      "correct": 2,
+      "explanation": "Pengecualian dikaitkan dengan maksud perubatan sebagaimana ditetapkan oleh pengamal perubatan yang didaftarkan di bawah Akta Perubatan 1971.",
+      "context": [
+        "Perhatikan bahawa pengecualian ini terikat kepada siapa yang menetapkan, bukan kepada bagaimana calon berasa. Ubat yang dicadangkan rakan atau dibeli sendiri tidak termasuk.",
+        "Pengecualian ini juga bukan jaminan keselamatan. Pengecualian bagi tujuan perubatan tidak bermaksud semua ubat preskripsi membolehkan seseorang memandu dengan selamat. Kesan mengantuk daripada ubat tetap satu risiko."
+      ],
+      "source": "101 §2.5(ii)"
+    },
+    {
+      "id": "bab2-practice-8",
+      "topic": "Bahan larangan",
+      "question": "Berkenaan minuman keras, apakah yang ditegah ke atas calon memandu dalam proses mendapatkan lesen?",
+      "options": [
+        "Hanya meminumnya sebelum memandu",
+        "Hanya menjualnya secara haram",
+        "Hanya meminumnya di premis institut memandu",
+        "Memiliki, menjual, mengedar atau meminumnya"
+      ],
+      "correct": 3,
+      "explanation": "Calon ditegah daripada memiliki, menjual, mengedar atau minum minuman keras.",
+      "context": [
+        "Skop tatakelakuan ini lebih luas daripada yang dijangka ramai. Ia bukan sekadar larangan memandu selepas minum — ia merangkumi pemilikan dan pengedaran juga.",
+        "Perhatikan juga bahawa tegahan ini terpakai pada bila-bila masa sepanjang proses mendapatkan lesen, bukan hanya pada hari latihan atau ujian."
+      ],
+      "source": "101 §2.5(iii)"
+    },
+    {
+      "id": "bab2-practice-9",
+      "topic": "Kehadiran",
+      "question": "Calon perlu menukar waktu latihan yang telah ditetapkan. Apakah tindakan yang perlu dilakukan terlebih dahulu?",
+      "options": [
+        "Dapatkan kebenaran Institut Memandu terlebih dahulu",
+        "Datang pada bila-bila masa pada hari yang sama",
+        "Minta rakan hadir sebagai pengganti",
+        "Maklumkan kepada institut selepas tidak hadir"
+      ],
+      "correct": 0,
+      "explanation": "Calon perlu hadir pada waktu dan tempat yang ditetapkan melainkan dengan kebenaran Institut Memandu terlebih dahulu.",
+      "context": [
+        "Perkataan terlebih dahulu yang menentukan jawapan. Memaklumkan selepas tidak hadir tidak memenuhi syarat, walaupun alasannya munasabah.",
+        "Meminta rakan hadir sebagai pengganti pula melanggar larangan berasingan tentang menyamar sebagai calon lain."
+      ],
+      "source": "101 §2.6(a)"
+    },
+    {
+      "id": "bab2-practice-10",
+      "topic": "Kehadiran",
+      "question": "Sistem kehadiran dalam talian mengalami masalah teknikal. Rakan sekelas yang benar-benar berada di kelas meminta anda mengesahkan kehadirannya. Apakah tindakan yang betul?",
+      "options": [
+        "Boleh, kerana dia memang berada di kelas",
+        "Boleh, jika dia memberikan kata laluannya",
+        "Boleh, dengan persetujuan calon-calon lain",
+        "Jangan merekod atau mengesahkan kehadiran calon lain"
+      ],
+      "correct": 3,
+      "explanation": "Larangan merekod atau mengesahkan kehadiran calon lain dinyatakan khusus dalam konteks masalah teknikal sistem dalam talian.",
+      "context": [
+        "Inilah sebab pilihan pertama menarik tetapi salah. Kehadiran fizikal rakan tidak memberi anda kebenaran untuk mengesahkan rekod bagi pihaknya.",
+        "Sebabnya praktikal: sebaik sahaja pengesahan oleh pihak ketiga dibenarkan atas alasan tertentu, rekod kehadiran tidak lagi boleh dipercayai. Masalah sistem itu diselesaikan oleh institut, bukan oleh calon."
+      ],
+      "source": "102 §2.6(b)(i)"
+    },
+    {
+      "id": "bab2-practice-11",
+      "topic": "Kehadiran",
+      "question": "Antara berikut, yang manakah turut dilarang secara khusus di bawah tatakelakuan Kehadiran?",
+      "options": [
+        "Bertanya soalan kepada pengajar semasa kelas",
+        "Berkongsi nota latihan dengan calon lain",
+        "Meminta orang lain menyamar menjadi calon memandu",
+        "Menghadiri kelas lebih awal daripada waktu ditetapkan"
+      ],
+      "correct": 2,
+      "explanation": "Selain menyamar sebagai calon lain, meminta orang lain menyamar menjadi calon memandu turut dilarang.",
+      "context": [
+        "Bahagian ini menyenaraikan tiga larangan berkaitan: mengesahkan kehadiran calon lain, menyamar sebagai calon lain, dan meminta orang lain menyamar.",
+        "Larangan ketiga penting kerana tanpanya, seseorang boleh berhujah bahawa dia sendiri tidak menyamar — dia hanya mengatur supaya orang lain berbuat demikian."
+      ],
+      "source": "102 §2.6(b)(iii)"
+    },
+    {
+      "id": "bab2-practice-12",
+      "topic": "Pakaian",
+      "question": "Selain berpakaian kemas, sesuai dan sopan, apakah satu lagi perkara yang perlu dielakkan ketika memilih pakaian untuk latihan dan ujian?",
+      "options": [
+        "Tidak boleh memakai pakaian berwarna gelap",
+        "Tidak boleh berpakaian mencolok mata yang mendatangkan anggapan negatif",
+        "Tidak boleh memakai pakaian sukan",
+        "Tidak boleh memakai pakaian yang sama dua hari berturut-turut"
+      ],
+      "correct": 1,
+      "explanation": "Calon tidak boleh berpakaian mencolok mata yang boleh mendatangkan anggapan negatif dalam kalangan orang awam.",
+      "context": [
+        "Ujiannya bukan citarasa peribadi, tetapi kesan kepada orang awam. Institut memandu dan pusat ujian ialah ruang awam, dan calon mewakili proses itu ketika berada di sana.",
+        "Syarat pertama pula — kemas, sesuai dan sopan — terpakai sepanjang masa menjalani latihan dan ujian, bukan pada hari ujian sahaja."
+      ],
+      "source": "102 §2.7"
+    },
+    {
+      "id": "bab2-practice-13",
+      "topic": "Gangguan seksual",
+      "question": "Seorang calon menghantar mesej bersifat seksual yang menyebabkan calon lain berasa terhina. Tiada sebarang sentuhan berlaku. Bagaimanakah keadaan ini dinilai?",
+      "options": [
+        "Tidak termasuk gangguan kerana berlaku melalui tulisan",
+        "Termasuk hanya jika dihantar semasa waktu latihan",
+        "Termasuk gangguan — perbuatan bertulis turut dikira, bukan sentuhan sahaja",
+        "Tidak termasuk jika penghantar menganggapnya sebagai jenaka"
+      ],
+      "correct": 2,
+      "explanation": "Gangguan seksual merangkumi perbuatan lisan, bukan lisan, visual, fizikal, psikologi dan bertulis. Sentuhan bukan syarat.",
+      "context": [
+        "Gangguan boleh berlaku dalam pelbagai bentuk. Mesej bertulis yang bersifat seksual juga boleh menyebabkan seseorang berasa terhina atau terancam walaupun tiada sentuhan.",
+        "Perhatikan juga di mana ukurannya diletakkan: pada kesan kepada penerima — tersinggung, terhina atau tergugat. Niat penghantar atau anggapan bahawa ia satu jenaka tidak mengubah penilaian itu."
+      ],
+      "source": "102 §2.8(b)"
+    },
+    {
+      "id": "bab2-practice-14",
+      "topic": "Antirasuah",
+      "question": "Dua pihak bersetuju untuk memberi dan menerima suapan kerana kedua-duanya mendapat manfaat. Apakah istilah yang digunakan bagi bentuk rasuah ini?",
+      "options": [
+        "Transactive",
+        "Autogenic",
+        "Nepotisme",
+        "Investive"
+      ],
+      "correct": 0,
+      "explanation": "Transactive merujuk kepada persetujuan untuk memberi dan menerima suapan yang menguntungkan kedua-dua pihak.",
+      "context": [
+        "Kunci kepada transactive ialah persetujuan dua hala. Kedua-dua pihak mahukan urus niaga itu, dan kedua-duanya mendapat sesuatu.",
+        "Bandingkan dengan extortive, di mana satu pihak ditekan melalui ugutan, dan dengan autogenic, di mana perlakuan itu sudah menjadi kebiasaan dan budaya sehingga tidak lagi disedari sebagai rasuah."
+      ],
+      "source": "103 Rajah 5"
+    },
+    {
+      "id": "bab2-practice-15",
+      "topic": "Antirasuah",
+      "question": "Seseorang mengugut pihak lain supaya sesuatu tindakan tidak diambil atau tidak dilaporkan kepada Pihak Berkuasa. Bentuk rasuah manakah yang paling sepadan?",
+      "options": [
+        "Defensive",
+        "Extortive",
+        "Investive",
+        "Transactive"
+      ],
+      "correct": 1,
+      "explanation": "Extortive melibatkan ugutan dengan tujuan supaya tindakan tidak diambil atau tidak dilaporkan kepada Pihak Berkuasa.",
+      "context": [
+        "Ciri utama extortive ialah ugutan supaya sesuatu tindakan tidak diambil atau tidak dilaporkan. Kenal pasti unsur ugutan dalam situasi ini.",
+        "Dalam defensive pula, bayaran dibuat untuk mendapatkan perlindungan, kelulusan atau kemudahan. Investive berbeza lagi — bayaran dibuat untuk menjamin balasan pada masa hadapan, bukan untuk sesuatu yang berlaku sekarang."
+      ],
+      "source": "103 Rajah 5"
+    }
+  ]
+}

@@ -1,0 +1,1039 @@
+{
+  "section": "C",
+  "title": {
+    "bm": "Lesen, KEJARA & Etika Pemandu",
+    "en": "Licensing, KEJARA & Driver Conduct"
+  },
+  "version": "v1-draft-2026-09-25",
+  "questions": [
+    {
+      "id": "C01",
+      "section": "C",
+      "topic": "C.classes",
+      "vehicle": "motorcycle",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Berapakah umur minimum untuk memohon lesen motosikal kelas B2?",
+        "en": "What is the minimum age to apply for a Class B2 motorcycle licence?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "16 tahun",
+          "en": "16 years"
+        },
+        {
+          "id": "b",
+          "bm": "17 tahun",
+          "en": "17 years"
+        },
+        {
+          "id": "c",
+          "bm": "18 tahun",
+          "en": "18 years"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Kelas motosikal bermula pada umur 16 tahun; kelas motokar seperti D dan DA pada umur 17 tahun.",
+        "en": "Motorcycle classes start at 16; car classes such as D and DA start at 17."
+      },
+      "internal": {
+        "source": "JPJ FAQ KPP Gabungan A3; KPP Bab 1 §2.1",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C02",
+      "section": "C",
+      "topic": "C.classes",
+      "vehicle": "car",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Berapakah umur minimum untuk memohon lesen motokar kelas D?",
+        "en": "What is the minimum age to apply for a Class D car licence?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "17 tahun",
+          "en": "17 years"
+        },
+        {
+          "id": "b",
+          "bm": "16 tahun",
+          "en": "16 years"
+        },
+        {
+          "id": "c",
+          "bm": "21 tahun",
+          "en": "21 years"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Kelas motokar ringan (A1, D, DA) memerlukan umur 17 tahun. Umur 21 tahun ialah bagi motokar berat dan jentera.",
+        "en": "Light car classes (A1, D, DA) require age 17. Age 21 applies to heavy vehicles and machinery."
+      },
+      "internal": {
+        "source": "JPJ FAQ KPP Gabungan A3; KPP Bab 1 §2.1",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C03",
+      "section": "C",
+      "topic": "C.classes",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah syarat untuk memohon lesen kelas E (motokar berat)?",
+        "en": "What is required to apply for a Class E (heavy vehicle) licence?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Berumur 18 tahun dan memiliki PDL kelas D",
+          "en": "Aged 18 and holding a Class D PDL"
+        },
+        {
+          "id": "b",
+          "bm": "Berumur 17 tahun dan lulus ujian KPP01",
+          "en": "Aged 17 and having passed KPP01"
+        },
+        {
+          "id": "c",
+          "bm": "Berumur 21 tahun dan memiliki CDL kelas D lebih dari 1 tahun",
+          "en": "Aged 21 and holding a Class D CDL for over 1 year"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Kelas E memerlukan pengalaman memandu yang kompeten: umur 21 tahun dan CDL kelas D melebihi setahun.",
+        "en": "Class E needs competent driving experience: age 21 and a Class D CDL held for over a year."
+      },
+      "internal": {
+        "source": "JPJ FAQ KPP Gabungan A3",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C04",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah tujuan Lesen Belajar Memandu (LDL)?",
+        "en": "What is the purpose of a Learner Driving Licence (LDL)?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Membenarkan pemandu baharu memandu bersendirian selama 2 tahun",
+          "en": "To let a new driver drive alone for 2 years"
+        },
+        {
+          "id": "b",
+          "bm": "Membenarkan seseorang belajar memandu sebelum ujian praktikal",
+          "en": "To let a person learn to drive before the practical test"
+        },
+        {
+          "id": "c",
+          "bm": "Menggantikan lesen yang hilang",
+          "en": "To replace a lost licence"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "LDL hanya untuk tujuan belajar memandu dan menjalani latihan sebelum ujian praktikal.",
+        "en": "An LDL is only for learning and training before the practical test."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(a)",
+        "origin": "From existing bab1-ldl-purpose (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C05",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "LDL boleh dikeluarkan atau diperbaharui bagi tempoh berapa lama setiap kali?",
+        "en": "For how long can an LDL be issued or renewed each time?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "1 atau 2 tahun",
+          "en": "1 or 2 years"
+        },
+        {
+          "id": "b",
+          "bm": "3 atau 6 bulan",
+          "en": "3 or 6 months"
+        },
+        {
+          "id": "c",
+          "bm": "12 bulan sahaja",
+          "en": "12 months only"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Setiap LDL berlaku 3 atau 6 bulan, dengan jumlah keseluruhan tidak melebihi 2 tahun.",
+        "en": "Each LDL runs 3 or 6 months, with a total of no more than 2 years."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(b)(i)",
+        "origin": "From existing bab1-ldl-renewal (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C06",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Dalam tempoh berapa lama calon mesti lulus semua ujian bagi kelas lesen yang dipohon, dari tarikh LDL pertama dikeluarkan?",
+        "en": "Within what period must a candidate pass all tests for the class applied for, counting from the first LDL?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "2 tahun",
+          "en": "2 years"
+        },
+        {
+          "id": "b",
+          "bm": "1 tahun",
+          "en": "1 year"
+        },
+        {
+          "id": "c",
+          "bm": "5 tahun",
+          "en": "5 years"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Jika gagal dalam 2 tahun, calon perlu mengulangi kursus, latihan dan ujian.",
+        "en": "If not done within 2 years, the candidate must repeat the course, training and tests."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(b)(ii)",
+        "origin": "From existing bab1-ldl-limit (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C07",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "motorcycle",
+      "format": "situation_to_rule",
+      "image": null,
+      "prompt": {
+        "bm": "Anda memegang LDL kelas B2. Seorang rakan meminta dibonceng pulang. Apakah jawapan yang betul?",
+        "en": "You hold a Class B2 LDL. A friend asks for a ride home as your pillion. What is the correct answer?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Boleh jika rakan itu memegang CDL",
+          "en": "Yes, if the friend holds a CDL"
+        },
+        {
+          "id": "b",
+          "bm": "Boleh jika jaraknya dekat",
+          "en": "Yes, if the distance is short"
+        },
+        {
+          "id": "c",
+          "bm": "Tidak boleh — pemegang LDL tidak boleh membawa penumpang",
+          "en": "No — LDL holders may not carry passengers"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "LDL hanya untuk belajar; pemegangnya tidak boleh membawa penumpang atau muatan.",
+        "en": "An LDL is only for learning; the holder may not carry passengers or load."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(e)(iii)",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C08",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": {
+        "src": null,
+        "required": false,
+        "spec": "L-plate"
+      },
+      "prompt": {
+        "bm": "Di manakah tanda 'L' perlu dipamerkan oleh pemegang LDL?",
+        "en": "Where must an LDL holder display the 'L' plate?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Di belakang kenderaan sahaja",
+          "en": "At the rear only"
+        },
+        {
+          "id": "b",
+          "bm": "Di cermin hadapan sahaja",
+          "en": "On the windscreen only"
+        },
+        {
+          "id": "c",
+          "bm": "Di hadapan dan di belakang kenderaan",
+          "en": "At the front and rear of the vehicle"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Tanda L mesti kelihatan dari hadapan dan belakang, bagi motosikal dan kenderaan lain.",
+        "en": "The L-plate must be visible from front and rear, for motorcycles and other vehicles."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(e)(i)",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C09",
+      "section": "C",
+      "topic": "C.ldl",
+      "vehicle": "car",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Pemegang LDL motokar hanya boleh memandu di bawah pengawasan siapa?",
+        "en": "Under whose supervision may a car LDL holder drive?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Mana-mana pemegang CDL",
+          "en": "Any CDL holder"
+        },
+        {
+          "id": "b",
+          "bm": "Pengajar institut memandu",
+          "en": "A driving institute instructor"
+        },
+        {
+          "id": "c",
+          "bm": "Ahli keluarga yang berumur 21 tahun ke atas",
+          "en": "A family member aged 21 or over"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Bagi motokar, latihan dengan LDL mesti diawasi oleh pengajar institut memandu.",
+        "en": "For cars, LDL training must be supervised by a driving institute instructor."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(e)(ii); JPJ FAQ D5",
+        "origin": "New",
+        "verify": "Motorcycle exception exists — keep stem car-only",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C10",
+      "section": "C",
+      "topic": "C.stages",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Lesen apakah dikeluarkan selepas calon lulus ujian memandu?",
+        "en": "Which licence is issued after a candidate passes the driving test?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Lesen Memandu Percubaan (PDL)",
+          "en": "Probationary Driving Licence (PDL)"
+        },
+        {
+          "id": "b",
+          "bm": "Lesen Memandu Kompeten (CDL)",
+          "en": "Competent Driving Licence (CDL)"
+        },
+        {
+          "id": "c",
+          "bm": "Permit Memandu Antarabangsa (IDP)",
+          "en": "International Driving Permit (IDP)"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Pemandu baharu melalui tempoh percubaan dengan PDL sebelum layak memohon CDL.",
+        "en": "New drivers go through a probation period on a PDL before they can apply for a CDL."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.2",
+        "origin": "From existing bab1-pdl (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C11",
+      "section": "C",
+      "topic": "C.stages",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Lesen manakah dipohon selepas tamat tempoh percubaan dan memenuhi syarat?",
+        "en": "Which licence is applied for after completing probation and meeting the conditions?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Lesen Memandu Kompeten (CDL)",
+          "en": "Competent Driving Licence (CDL)"
+        },
+        {
+          "id": "b",
+          "bm": "Lesen Belajar Memandu (LDL)",
+          "en": "Learner Driving Licence (LDL)"
+        },
+        {
+          "id": "c",
+          "bm": "Lesen Kenderaan Barangan (GDL)",
+          "en": "Goods Driving Licence (GDL)"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "CDL ialah lesen penuh selepas tempoh percubaan PDL tamat dengan baik.",
+        "en": "The CDL is the full licence after the PDL probation ends satisfactorily."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.3",
+        "origin": "From existing bab1-cdl (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C12",
+      "section": "C",
+      "topic": "C.types",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Lesen manakah diperlukan untuk memandu kenderaan perkhidmatan awam seperti bas?",
+        "en": "Which licence is needed to drive a public service vehicle such as a bus?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Lesen GDL",
+          "en": "GDL licence"
+        },
+        {
+          "id": "b",
+          "bm": "Permit IDP",
+          "en": "IDP"
+        },
+        {
+          "id": "c",
+          "bm": "Lesen PSV",
+          "en": "PSV licence"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "PSV ialah lesen vokasional untuk kenderaan perkhidmatan awam. GDL untuk kenderaan barangan.",
+        "en": "A PSV licence is the vocational licence for public service vehicles. GDL is for goods vehicles."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3 (jenis lesen)",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C13",
+      "section": "C",
+      "topic": "C.types",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah tujuan Permit Memandu Antarabangsa (IDP)?",
+        "en": "What is an International Driving Permit (IDP) for?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Memandu kenderaan berat di Malaysia",
+          "en": "Driving heavy vehicles in Malaysia"
+        },
+        {
+          "id": "b",
+          "bm": "Memandu di negara lain yang mengiktirafnya",
+          "en": "Driving in other countries that recognise it"
+        },
+        {
+          "id": "c",
+          "bm": "Menggantikan LDL bagi warga asing",
+          "en": "Replacing an LDL for foreigners"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "IDP digunakan bersama lesen Malaysia yang sah untuk memandu di luar negara.",
+        "en": "An IDP is used with a valid Malaysian licence to drive abroad."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3 (IDP)",
+        "origin": "New",
+        "verify": "Confirm IDP description in textbook",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C14",
+      "section": "C",
+      "topic": "C.eligibility",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Antara berikut, yang manakah syarat kesihatan untuk memohon lesen memandu?",
+        "en": "Which of these is a health requirement for a driving licence?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Boleh melihat sejauh 10 meter tanpa cermin mata",
+          "en": "Able to see 10 metres ahead without glasses"
+        },
+        {
+          "id": "b",
+          "bm": "Boleh melihat sejauh 23 meter dan tidak buta warna",
+          "en": "Able to see 23 metres ahead and not colour blind"
+        },
+        {
+          "id": "c",
+          "bm": "Lulus ujian kecergasan fizikal di JPJ",
+          "en": "Passing a physical fitness test at JPJ"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Buku KPP menyatakan syarat penglihatan 23 meter dan tidak buta warna, di bawah Kaedah 5, Kaedah-Kaedah Kenderaan Motor (Lesen Memandu) 1992.",
+        "en": "The KPP book states 23-metre vision and not colour blind, under Rule 5 of the Motor Vehicles (Driving Licence) Rules 1992."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §2.2",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C15",
+      "section": "C",
+      "topic": "C.test",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Dalam tempoh berapa lama dari tarikh sijil JPJL2A calon mesti lulus Ujian Bahagian I (teori)?",
+        "en": "Within how long of the JPJL2A certificate date must a candidate pass the Part I (theory) test?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "1 tahun",
+          "en": "1 year"
+        },
+        {
+          "id": "b",
+          "bm": "2 tahun",
+          "en": "2 years"
+        },
+        {
+          "id": "c",
+          "bm": "6 bulan",
+          "en": "6 months"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Jika tidak selesai dalam 1 tahun, calon perlu mengulangi kursus KPP01 dan Ujian Bahagian I.",
+        "en": "If not completed within 1 year, the candidate must repeat the KPP01 course and the Part I test."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §3.1(f)(i)",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C16",
+      "section": "C",
+      "topic": "C.kejara",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah tujuan utama sistem KEJARA?",
+        "en": "What is the main purpose of the KEJARA system?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Mengutip saman dengan lebih cepat",
+          "en": "To collect fines faster"
+        },
+        {
+          "id": "b",
+          "bm": "Memberi ganjaran kepada pemandu berhemah",
+          "en": "To reward careful drivers"
+        },
+        {
+          "id": "c",
+          "bm": "Mendisiplinkan pemandu dan mengurangkan kesalahan berulang",
+          "en": "To discipline drivers and reduce repeat offences"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "KEJARA memberi mata demerit bagi kesalahan terjadual supaya pemandu yang mengulangi kesalahan dikenakan tindakan.",
+        "en": "KEJARA gives demerit points for scheduled offences so repeat offenders face action."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §12.3",
+        "origin": "From existing bab1-kejara (MOVE)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C17",
+      "section": "C",
+      "topic": "C.kejara",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Seorang pemegang CDL mencapai 20 mata demerit buat kali pertama. Apakah tindakan di bawah KEJARA?",
+        "en": "A CDL holder reaches 20 demerit points for the first time. What happens under KEJARA?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Lesen digantung 6 bulan",
+          "en": "The licence is suspended for 6 months"
+        },
+        {
+          "id": "b",
+          "bm": "Lesen dibatalkan",
+          "en": "The licence is revoked"
+        },
+        {
+          "id": "c",
+          "bm": "Diberi amaran",
+          "en": "A warning is issued"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Kali pertama ialah amaran; penggantungan bermula pada kali kedua.",
+        "en": "The first time is a warning; suspension starts on the second occasion."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §12 Jadual 6",
+        "origin": "New",
+        "verify": "VERIFY — table garbled in extract; check printed book and JPJ KEJARA FAQ",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C18",
+      "section": "C",
+      "topic": "C.kejara",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Pemegang CDL mencapai 20 mata demerit buat kali kedua. Apakah tindakan di bawah KEJARA?",
+        "en": "A CDL holder reaches 20 demerit points for the second time. What happens under KEJARA?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Diberi amaran sekali lagi",
+          "en": "Another warning is issued"
+        },
+        {
+          "id": "b",
+          "bm": "Lesen digantung selama 6 hingga 8 bulan",
+          "en": "The licence is suspended for 6 to 8 months"
+        },
+        {
+          "id": "c",
+          "bm": "Lesen dibatalkan serta-merta",
+          "en": "The licence is revoked at once"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Penggantungan bertambah lama bagi setiap kali mata demerit mencapai 20.",
+        "en": "Suspension gets longer each time demerits reach 20."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §12 Jadual 6",
+        "origin": "New",
+        "verify": "VERIFY — as C17",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C19",
+      "section": "C",
+      "topic": "C.kejara",
+      "vehicle": "all",
+      "format": "fact_recall",
+      "image": null,
+      "prompt": {
+        "bm": "Bilakah tindakan pembatalan lesen dibuat di bawah KEJARA?",
+        "en": "When is a licence revoked under KEJARA?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Apabila lesen telah digantung 3 kali dalam tempoh 5 tahun",
+          "en": "When it has been suspended 3 times within 5 years"
+        },
+        {
+          "id": "b",
+          "bm": "Apabila pemandu mendapat saman pertama",
+          "en": "After a driver's first summons"
+        },
+        {
+          "id": "c",
+          "bm": "Apabila mata demerit mencapai 10",
+          "en": "When demerits reach 10"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Pembatalan ialah tindakan paling berat, selepas penggantungan berulang dalam tempoh yang ditetapkan.",
+        "en": "Revocation is the heaviest step, after repeated suspensions within a set period."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §12 Jadual 6",
+        "origin": "New",
+        "verify": "VERIFY — as C17",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C20",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "concept",
+      "image": null,
+      "prompt": {
+        "bm": "Kod Etika Pemandu menggabungkan tiga perkara. Apakah ketiga-tiganya?",
+        "en": "The Driver Code of Ethics combines three elements. What are they?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Pengetahuan, kemahiran memandu dan nilai murni",
+          "en": "Knowledge, driving skill and good values"
+        },
+        {
+          "id": "b",
+          "bm": "Kelajuan, kemahiran dan keyakinan",
+          "en": "Speed, skill and confidence"
+        },
+        {
+          "id": "c",
+          "bm": "Lesen, insurans dan cukai jalan",
+          "en": "Licence, insurance and road tax"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Pemanduan selamat bukan sekadar tahu peraturan; ia memerlukan kemahiran dan sikap yang betul.",
+        "en": "Safe driving is not just knowing the rules; it needs skill and the right attitude."
+      },
+      "internal": {
+        "source": "KPP Bab 2 §1–2",
+        "origin": "From existing bab2-practice-2 (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C21",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "situation_to_concept",
+      "image": null,
+      "prompt": {
+        "bm": "Amir tahu semua peraturan dan mahir mengawal kereta, tetapi mudah marah apabila perlu memberi laluan. Aspek manakah yang perlu diperbaiki?",
+        "en": "Amir knows every rule and controls his car well, but gets angry when he has to give way. Which aspect needs work?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kognitif — pengetahuan peraturan",
+          "en": "Cognitive — knowledge of the rules"
+        },
+        {
+          "id": "b",
+          "bm": "Psikomotor — kemahiran mengawal kenderaan",
+          "en": "Psychomotor — vehicle-control skill"
+        },
+        {
+          "id": "c",
+          "bm": "Afektif — sikap dan nilai ketika memandu",
+          "en": "Affective — attitude and values while driving"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Pengetahuan dan kemahiran Amir sudah baik; yang lemah ialah sikap, iaitu aspek afektif.",
+        "en": "Amir's knowledge and skill are fine; the weak area is attitude, the affective aspect."
+      },
+      "internal": {
+        "source": "KPP Bab 2 §1",
+        "origin": "From existing bab2-practice-1 (KEEP), trimmed to 3 options",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C22",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Seseorang menawarkan jaminan lulus ujian jika calon memberi ganjaran kepada pengajar. Apakah tindakan yang betul?",
+        "en": "Someone offers a guaranteed pass if the candidate gives the instructor a reward. What is the correct action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Terima jika jumlahnya kecil",
+          "en": "Accept if the amount is small"
+        },
+        {
+          "id": "b",
+          "bm": "Tolak sepenuhnya kerana ia dilarang",
+          "en": "Refuse completely because it is prohibited"
+        },
+        {
+          "id": "c",
+          "bm": "Terima jika dibayar selepas lulus",
+          "en": "Accept if paid after passing"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Apa-apa ganjaran untuk menjamin kelulusan ialah rasuah, tanpa mengira jumlah atau masa bayaran.",
+        "en": "Any reward to guarantee a pass is corruption, whatever the amount or timing."
+      },
+      "internal": {
+        "source": "KPP Bab 2 §2.1–2.2",
+        "origin": "From existing bab2-practice-3 (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C23",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "situation_to_concept",
+      "image": null,
+      "prompt": {
+        "bm": "Selepas ujian, sebelum keputusan diumumkan, seorang calon memberi hadiah kepada penguji 'sebagai tanda terima kasih'. Bagaimanakah tindakan ini dinilai?",
+        "en": "After the test, before the result is announced, a candidate gives the examiner a gift 'as a thank-you'. How is this judged?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Dibenarkan kerana ujian sudah tamat",
+          "en": "Allowed, because the test is over"
+        },
+        {
+          "id": "b",
+          "bm": "Tidak dibenarkan kerana boleh mempengaruhi keputusan",
+          "en": "Not allowed, because it can influence the result"
+        },
+        {
+          "id": "c",
+          "bm": "Dibenarkan jika nilainya kecil",
+          "en": "Allowed if it is of small value"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Hadiah yang dikaitkan dengan proses lesen dilarang, walaupun diberi selepas ujian.",
+        "en": "A gift linked to the licensing process is prohibited, even after the test."
+      },
+      "internal": {
+        "source": "KPP Bab 2 §2.1–2.2",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C24",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Sistem kehadiran dalam talian bermasalah. Rakan sekelas meminta anda mengesahkan kehadirannya. Apakah tindakan yang betul?",
+        "en": "The online attendance system is down. A classmate asks you to confirm their attendance. What is the correct action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Jangan merekod atau mengesahkan kehadiran calon lain",
+          "en": "Do not record or confirm another candidate's attendance"
+        },
+        {
+          "id": "b",
+          "bm": "Sahkan kerana rakan itu memang hadir",
+          "en": "Confirm it because the classmate really is present"
+        },
+        {
+          "id": "c",
+          "bm": "Sahkan dan maklumkan pengajar kemudian",
+          "en": "Confirm it and tell the instructor later"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Tatakelakuan melarang calon merekod kehadiran orang lain. Laporkan masalah sistem kepada Institut Memandu.",
+        "en": "The code of conduct bars candidates from recording others' attendance. Report the system problem to the driving institute."
+      },
+      "internal": {
+        "source": "KPP Bab 2 (kehadiran)",
+        "origin": "From existing bab2-practice-10 (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "C25",
+      "section": "C",
+      "topic": "C.ethics",
+      "vehicle": "all",
+      "format": "situation_to_concept",
+      "image": null,
+      "prompt": {
+        "bm": "Seorang calon menghantar mesej bersifat seksual kepada calon lain. Tiada sentuhan berlaku. Bagaimanakah keadaan ini dinilai?",
+        "en": "A candidate sends a sexual message to another candidate. There is no physical contact. How is this judged?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Bukan kesalahan kerana tiada sentuhan",
+          "en": "Not an offence because there was no contact"
+        },
+        {
+          "id": "b",
+          "bm": "Hanya salah jika dilakukan di dalam kelas",
+          "en": "Only wrong if done in class"
+        },
+        {
+          "id": "c",
+          "bm": "Gangguan seksual — perbuatan bertulis turut dikira",
+          "en": "Sexual harassment — written conduct counts too"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Gangguan seksual merangkumi perbuatan lisan, bukan lisan, visual, fizikal, psikologi dan bertulis. Sentuhan bukan syarat.",
+        "en": "Sexual harassment includes verbal, non-verbal, visual, physical, psychological and written conduct. Touching is not required."
+      },
+      "internal": {
+        "source": "KPP Bab 2 (gangguan seksual)",
+        "origin": "From existing bab2-practice-13 (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    }
+  ]
+}

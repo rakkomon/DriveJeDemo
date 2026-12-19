@@ -1,0 +1,46 @@
+{
+  "name": "drivejewebsite",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "portal:dev": "node scripts/portal-run.mjs dev",
+    "portal:build": "node scripts/portal-run.mjs build",
+    "portal:start": "node scripts/portal-run.mjs start",
+    "emulators": "node scripts/portal-run.mjs emulators",
+    "test:emulator": "node scripts/portal-run.mjs verify",
+    "portal:doctor": "node scripts/portal-doctor.mjs",
+    "prototype:serve": "node scripts/prototype-server.mjs",
+    "test:prototype": "node --test reference/portal-prototype/prototype.test.cjs reference/portal-prototype/notifications.test.cjs",
+    "portal:create-school": "node scripts/create-school.mjs",
+    "portal:sync-auth": "node scripts/sync-staff-auth.mjs",
+    "portal:local": "node scripts/portal-local.mjs",
+    "test:local": "node --test tests/portal/local-launcher.test.mjs",
+    "portal:perf": "node scripts/perf-measure.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "firebase": "^12.19.0",
+    "firebase-admin": "^14.5.0",
+    "next": "^16.3.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "server-only": "^0.0.1"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^5.0.2",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@testing-library/jest-dom": "^7.0.0",
+    "@testing-library/react": "^16.3.2",
+    "@testing-library/user-event": "^14.6.3",
+    "firebase-tools": "^15.34.0",
+    "jest": "^30.4.2",
+    "jest-environment-jsdom": "^30.4.1",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^4.3.3"
+  }
+}

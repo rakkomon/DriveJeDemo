@@ -1,0 +1,545 @@
+{
+  "shots": 27,
+  "issues": [],
+  "visualChecks": [
+    {
+      "name": "01-overview-empty",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "02-inbox",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "03-registration-review",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "03b-registration-verified",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "04-payments",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "05-payments-record-drawer",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "06-payments-ledger-drawer",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "07-pipeline-board",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "08-pipeline-kpp01",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "09-pipeline-computer-test",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "10-pipeline-registered",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "11-overview-with-data",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "12-export-no-profile",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "13-export-profile-selected",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "14-export-new-profile-suggestions",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "15-learners",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "16-settings-setup-progress",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "17-settings-staff",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "18-settings-vehicles-add-drawer",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "19-settings-packages",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "20-automations",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "21-bm-pipeline-kpp01",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "22-bm-payments",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "23-bm-overview",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "__nextjs-Geist"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": true,
+      "reportedBugText": false
+    },
+    {
+      "name": "24-instructor-today",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "25-second-school-payments-empty",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    },
+    {
+      "name": "26-second-school-pipeline-empty",
+      "sidebar": 1,
+      "fonts": [
+        "Inter",
+        "Inter Fallback",
+        "Plus Jakarta Sans"
+      ],
+      "logos": [
+        {
+          "loaded": true
+        }
+      ],
+      "alerts": [],
+      "underlined": [],
+      "horizontalOverflow": false,
+      "hasLearner": false,
+      "reportedBugText": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# Proposed local integration branch
+Planning only. No branch creation, merge, commit or push has occurred for this analysis.
+After the owner authorizes integration, create local pilot from portal-pilot, then merge the pinned provisional website-demo-launch commit ede7f1f. Before creating it, show current status and preserve all uncommitted user work, including planning files. Current branch is portal-pilot at d8aecfa; common ancestor is 083f6bdd642b05aa7a7f0afc450ee52a91a2b5be.
+A read-only comparison of changed paths from that ancestor found ZERO paths changed on both branches. Therefore no overlapping-file textual conflicts are predicted at these pinned commits. No actual merge was attempted, so this is not a tested merge result. Recompute if either branch advances.
+| Files requiring integration review | Proposed resolution |
+| --- | --- |
+| lib/launchDate.js, lib/app/demoSchools.js, lib/app/schoolRepository.js, components/app/EnrolFlow.js, app/app/* | Retain website marketing work; enable real v2 booking only in the pilot mode/configuration. Prevent fictional school fixtures and simulated payment from entering pilot records. |
+| lib/app/pricing.js and pricing tests | Preserve existing public-site behavior until separately released; add an explicit pilot package pricing policy with zero fee and 8% SST, validated on the server. Future 10% markup requires a new version/policy. |
+| app/api/enrolments/route.js, lib/app/createEnrolment.js | Keep safe delayed Admin initialization, then adapt to shared v2 transactional booking and receipt behavior. Preserve signup; bypass client booking gates only through approved pilot configuration. |
+| app/api/portal/**, lib/portal/serverAuth.js, lib/server/portalAuth.js | Keep portal-pilot staff membership work and replace the weaker legacy route helper. Verify current role and membership in every command. |
+| next.config.mjs, app/app/layout.js, lib/app/AuthContext.js, jest.setup.js, app/globals.css | Review website changes for compatibility with APP_MODE=portal and tests. Run two local modes using separate build directories/configuration. |
+| package.json, scripts/portal-*.mjs, docs/handoff, reference/portal-prototype | Keep portal-pilot scripts, doctor fixes and prototype relocation. Do not restore removed legacy pages or demo context. |
+| firestore.rules and firestore.indexes.json | Existing candidate rules match portal rules. Apply additive v2 paths with preserved learner write behavior; ask before every staging deployment. |
+| AGENTS.md, CONTEXT.md | Review website documentation changes against actual merged Next.js/runtime; keep relevant current guidance. |
+These are semantic integration work items, not fabricated Git conflict reports. Week 1 tests website request and portal inbox from the same pilot source tree, both on localhost with shared driveje-school-portal, after explicit database-deployment approval where needed.
+Never push to the website production branch. No Vercel deployments before go-live week. At go-live, STOP and ask the owner to confirm the production branch and SHA with Gerald; website-demo-launch remains TO CONFIRM until then. Portal deployment target is portal.driveje.com on Vercel, configured in that week.

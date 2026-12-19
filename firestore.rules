@@ -1,0 +1,195 @@
+rules_version = '2';
+
+// Security rules for the DriveJe booking section. Anything not matched below is denied.
+// Trusted writes (enrolment status, milestones, payments) go through the server with the Admin SDK, which
+// bypasses these rules, or come from the DriveJe team signed in with the `admin` custom claim.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return signedIn() && 'admin' in request.auth.token && request.auth.token.admin == true;
+    }
+
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+
+    // Claims are a routing hint. Current membership, school and staff records
+    // revoke access immediately, without waiting for an ID token to expire.
+    function legacyStaffOf(schoolId) {
+      return signedIn()
+        && 'schoolId' in request.auth.token && request.auth.token.schoolId == schoolId
+        && 'schoolRole' in request.auth.token
+        && request.auth.token.schoolRole in ['schoolAdmin', 'instructor']
+        && get(/databases/$(database)/documents/schools/$(schoolId)).data.portal.status == 'active'
+        && get(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)).data.active == true
+        && get(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)).data.schoolId == schoolId
+        && get(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)).data.role == request.auth.token.schoolRole
+        && get(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)).data.authVersion == request.auth.token.portalVersion
+        && get(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)).data.active == true
+        && get(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)).data.role == request.auth.token.schoolRole
+        && get(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)).data.authVersion == request.auth.token.portalVersion;
+    }
+    function isStaffOf(schoolId) {
+      return signedIn() && (exists(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)/schools/$(schoolId))
+        ? scopedStaffOf(schoolId) : legacyStaffOf(schoolId));
+    }
+    function scopedStaffOf(schoolId) {
+      let member = get(/databases/$(database)/documents/portalMemberships/$(request.auth.uid)/schools/$(schoolId)).data;
+      let staff = get(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)).data;
+      return member.active == true && member.schoolId == schoolId
+        && get(/databases/$(database)/documents/schools/$(schoolId)).data.portal.status == 'active'
+        && staff.active == true && staff.role in ['schoolAdmin','instructor']
+        && staff.role == member.role && staff.authVersion == member.authVersion;
+    }
+    function isSchoolAdmin(schoolId) {
+      return isStaffOf(schoolId) && get(/databases/$(database)/documents/schools/$(schoolId)/staff/$(request.auth.uid)).data.role == 'schoolAdmin';
+    }
+    function isLearner(data) {
+      return signedIn() && (('uid' in data && data.uid == request.auth.uid)
+        || ('learnerUid' in data && data.learnerUid == request.auth.uid));
+    }
+
+    // The school directory is public; only the team edits it.
+    match /schools/{schoolId} {
+      allow read: if true;
+      allow write: if false;
+    }
+
+    // A learner's own profile, match answers and learning progress.
+    match /users/{uid} {
+      allow read, write: if isSelf(uid) || isAdmin();
+
+      match /learnProgress/{itemId} {
+        allow read, write: if isSelf(uid) || isAdmin();
+      }
+    }
+
+    // An enrolment is readable by its learner and by staff of its school; nobody writes it directly. Status,
+    // milestones and amounts change only through the server (learner reservations, school portal actions).
+    match /enrolments/{enrolmentId} {
+      allow read: if isAdmin() || isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+
+    // Payments (one per enrolment, paid in full up front) and lessons follow the same rule: the learner and their
+    // school can read, only the server writes.
+    match /payments/{paymentId} {
+      allow read: if isAdmin() || isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+
+    match /lessons/{lessonId} {
+      allow read: if isAdmin() || isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId)
+        || (isStaffOf(resource.data.schoolId) && resource.data.instructorUid == request.auth.uid);
+      allow write: if false;
+    }
+    match /schools/{schoolId}/{kind}/{id} {
+      allow read: if isAdmin() || isSchoolAdmin(schoolId)
+        || (isStaffOf(schoolId) && kind in ['vehicles', 'classes', 'blocks'])
+        || (kind == 'staff' && id == request.auth.uid && isStaffOf(schoolId));
+      allow write: if false;
+    }
+    match /enrolments/{enrolmentId}/payments/{stageKey} {
+      allow read: if isAdmin()
+        || isLearner(get(/databases/$(database)/documents/enrolments/$(enrolmentId)).data)
+        || isSchoolAdmin(get(/databases/$(database)/documents/enrolments/$(enrolmentId)).data.schoolId);
+      allow write: if false;
+    }
+    // Financial fields cannot be hidden within a readable Firestore document.
+    // Step 3 will populate this explicit projection without package prices/amounts.
+    match /instructorLearners/{id} {
+      allow read: if isAdmin() || isSchoolAdmin(resource.data.schoolId)
+        || (isStaffOf(resource.data.schoolId) && resource.data.instructorUid == request.auth.uid);
+      allow write: if false;
+    }
+    match /lessonLogs/{id} {
+      allow read: if isAdmin() || isSchoolAdmin(resource.data.schoolId)
+        || (isStaffOf(resource.data.schoolId) && resource.data.instructorUid == request.auth.uid);
+      allow write: if false;
+    }
+    match /auditLog/{id} {
+      allow read: if isAdmin() || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+    match /notifications/{id} {
+      allow read: if isAdmin() || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+    match /portalMemberships/{uid} {
+      allow read: if isSelf(uid) || isAdmin();
+      allow write: if false;
+    }
+    // Booking v2 is written exclusively by authenticated server commands.
+    match /bookings/{id} {
+      allow read: if isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+    match /learners/{id} {
+      allow read: if isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+      match /restricted/{document} { allow read, write: if false; }
+    }
+    match /bookingEvents/{id} {
+      allow read: if isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+    match /enrolments/{id}/stageBalances/{stageId} {
+      allow read: if isLearner(resource.data) || isSchoolAdmin(resource.data.schoolId);
+      allow write: if false;
+    }
+    match /schools/{schoolId}/packageVersions/{id} {
+      allow read: if resource.data.published == true;
+      allow write: if false;
+    }
+    match /learnerProfiles/{uid} {
+      allow read: if isSelf(uid);
+      allow write: if false;
+    }
+    match /phoneIndex/{id} { allow read, write: if false; }
+    match /rateLimits/{id} { allow read, write: if false; }
+    match /activeBookings/{id} { allow read, write: if false; }
+    match /commandReceipts/{id} { allow read, write: if false; }
+    match /outbox/{id} { allow read, write: if false; }
+    match /invites/{id} { allow read, write: if false; }
+    match /inviteIndexes/{id} { allow read, write: if false; }
+    match /authOperations/{id} { allow read, write: if false; }
+    match /slotLocks/{id} { allow read, write: if false; }
+
+    // Quote requests for schools without published packages: anyone can send one with the expected shape, nobody
+    // but the team can read, change or delete them.
+    match /quoteRequests/{requestId} {
+      allow create: if request.resource.data.keys().hasOnly(["schoolId", "name", "contact", "licenceClass", "message", "uid", "createdAt"])
+        && request.resource.data.schoolId is string && request.resource.data.schoolId.size() <= 80
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 100
+        && request.resource.data.contact is string && request.resource.data.contact.size() > 0 && request.resource.data.contact.size() <= 120
+        && request.resource.data.licenceClass in ["D", "DA", "B2", "BFULL"]
+        && request.resource.data.message is string && request.resource.data.message.size() <= 1000
+        && (request.resource.data.uid == null || (signedIn() && request.resource.data.uid == request.auth.uid))
+        && request.resource.data.createdAt == request.time;
+      allow read, update, delete: if isAdmin();
+    }
+
+    // Reviews are public. A learner may post one review per enrolment (the review id is the enrolment id), only for
+    // their own enrolment, at that enrolment's school, once it is active or completed (BOOKED_STATUSES in
+    // lib/app/enrolment.js). Reviews can't be edited by learners; the team can moderate.
+    match /reviews/{enrolmentId} {
+      allow read: if true;
+      allow create: if signedIn()
+        && request.resource.data.keys().hasOnly(["schoolId", "enrolmentId", "uid", "rating", "text", "authorName", "packageName", "licenceClass", "createdAt"])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.enrolmentId == enrolmentId
+        && get(/databases/$(database)/documents/enrolments/$(enrolmentId)).data.uid == request.auth.uid
+        && get(/databases/$(database)/documents/enrolments/$(enrolmentId)).data.schoolId == request.resource.data.schoolId
+        && get(/databases/$(database)/documents/enrolments/$(enrolmentId)).data.status in ["active", "completed"]
+        && request.resource.data.rating is int && request.resource.data.rating >= 1 && request.resource.data.rating <= 5
+        && request.resource.data.text is string && request.resource.data.text.size() >= 10 && request.resource.data.text.size() <= 1000
+        && request.resource.data.authorName is string && request.resource.data.authorName.size() <= 60
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if isAdmin();
+    }
+  }
+}

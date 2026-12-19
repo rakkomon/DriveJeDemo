@@ -1,0 +1,1043 @@
+{
+  "section": "B",
+  "title": {
+    "bm": "Pemanduan Selamat & Situasi Jalan Raya",
+    "en": "Safe Driving & Road Situations"
+  },
+  "version": "v1-draft-2026-09-25",
+  "questions": [
+    {
+      "id": "B01",
+      "section": "B",
+      "topic": "B.defensive",
+      "vehicle": "all",
+      "format": "concept_order",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah urutan langkah IPDA dalam pemanduan berhemah?",
+        "en": "What is the order of the IPDA steps in defensive driving?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Ramal, kenal pasti, bertindak, buat keputusan",
+          "en": "Predict, identify, act, decide"
+        },
+        {
+          "id": "b",
+          "bm": "Bertindak, kenal pasti, ramal, buat keputusan",
+          "en": "Act, identify, predict, decide"
+        },
+        {
+          "id": "c",
+          "bm": "Kenal pasti, ramal, buat keputusan, bertindak",
+          "en": "Identify, predict, decide, act"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Bahaya perlu dikenal pasti dahulu sebelum diramal akibatnya. Keputusan dibuat sebelum tindakan.",
+        "en": "A hazard must be identified before its outcome can be predicted. The decision comes before the action."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §1 (IPDA)",
+        "origin": "New",
+        "verify": "Confirm BM step names match textbook wording",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B02",
+      "section": "B",
+      "topic": "B.defensive",
+      "vehicle": "all",
+      "format": "situation_to_prediction",
+      "image": {
+        "src": null,
+        "required": false,
+        "spec": "Optional illustration"
+      },
+      "prompt": {
+        "bm": "Sebiji bola bergolek keluar dari celah kereta yang diletakkan di tepi jalan. Apakah jangkaan yang paling sesuai?",
+        "en": "A ball rolls out from between parked cars. What is the most sensible prediction?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Bola itu akan berhenti sendiri di tepi jalan",
+          "en": "The ball will stop by itself at the roadside"
+        },
+        {
+          "id": "b",
+          "bm": "Seorang kanak-kanak mungkin berlari keluar mengejarnya",
+          "en": "A child may run out after it"
+        },
+        {
+          "id": "c",
+          "bm": "Kenderaan di belakang akan memberi laluan",
+          "en": "The vehicle behind will give way"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Pemandu berhemah meramal apa yang mungkin menyusul. Perlahankan dan bersedia untuk berhenti.",
+        "en": "A defensive driver predicts what may follow. Slow down and be ready to stop."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §1; Bab 1 §11",
+        "origin": "From existing bab3-predict (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B03",
+      "section": "B",
+      "topic": "B.defensive",
+      "vehicle": "all",
+      "format": "concept_order",
+      "image": null,
+      "prompt": {
+        "bm": "Apakah urutan rutin CITO sebelum menukar lorong?",
+        "en": "What is the CITO routine order before changing lanes?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Isyarat, olah gerak, cermin, titik buta",
+          "en": "Signal, manoeuvre, mirror, blind spot"
+        },
+        {
+          "id": "b",
+          "bm": "Cermin, isyarat, titik buta, olah gerak",
+          "en": "Mirror, signal, blind spot, manoeuvre"
+        },
+        {
+          "id": "c",
+          "bm": "Titik buta, cermin, olah gerak, isyarat",
+          "en": "Blind spot, mirror, manoeuvre, signal"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Periksa cermin dahulu, beri isyarat, periksa titik buta, kemudian baru bergerak apabila selamat.",
+        "en": "Check the mirror first, signal, check the blind spot, and move only when it is safe."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §2",
+        "origin": "From existing bab3-cito (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B04",
+      "section": "B",
+      "topic": "B.defensive",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Lampu isyarat membelok anda sudah menyala, tetapi sebuah motosikal masih berada di sisi kenderaan. Apakah tindakan anda?",
+        "en": "Your indicator is on, but a motorcycle is still beside your vehicle. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tunggu sehingga ada ruang selamat sebelum bergerak",
+          "en": "Wait until there is a safe gap before moving"
+        },
+        {
+          "id": "b",
+          "bm": "Bergerak kerana isyarat sudah diberi",
+          "en": "Move because you have already signalled"
+        },
+        {
+          "id": "c",
+          "bm": "Bunyikan hon supaya motosikal itu mengalah",
+          "en": "Sound the horn so the motorcycle gives way"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Isyarat hanya menyatakan niat; ia tidak memberi hak laluan. Bergerak hanya apabila ruang benar-benar selamat.",
+        "en": "A signal only shows your intention; it does not give you right of way. Move only when the gap is actually safe."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §2–§3",
+        "origin": "From existing bab3-signal (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B05",
+      "section": "B",
+      "topic": "B.defensive",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda hendak bergerak dari tepi jalan. Cermin sisi menunjukkan tiada kenderaan. Apakah langkah seterusnya?",
+        "en": "You want to move off from the roadside. The side mirror shows no vehicles. What is the next step?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Terus bergerak kerana cermin kosong",
+          "en": "Move off at once because the mirror is clear"
+        },
+        {
+          "id": "b",
+          "bm": "Bunyikan hon, kemudian bergerak",
+          "en": "Sound the horn, then move off"
+        },
+        {
+          "id": "c",
+          "bm": "Beri isyarat dan toleh untuk memeriksa titik buta",
+          "en": "Signal and turn your head to check the blind spot"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Cermin tidak menunjukkan semua kawasan. CITO memerlukan pemeriksaan titik buta sebelum olah gerak.",
+        "en": "Mirrors leave blind spots. CITO requires a blind-spot check before the manoeuvre."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §2–§3",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B06",
+      "section": "B",
+      "topic": "B.following",
+      "vehicle": "all",
+      "format": "situation_to_rule",
+      "image": null,
+      "prompt": {
+        "bm": "Anda mengekori kereta di jalan kering pada waktu siang. Kereta itu melepasi sebatang tiang. Bilakah paling awal kereta anda patut melepasi tiang yang sama?",
+        "en": "You are following a car on a dry road in daylight. It passes a post. What is the earliest your car should pass the same post?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Selepas 1 saat",
+          "en": "After 1 second"
+        },
+        {
+          "id": "b",
+          "bm": "Sebaik sahaja kereta itu melepasinya",
+          "en": "As soon as the car has passed it"
+        },
+        {
+          "id": "c",
+          "bm": "Selepas sekurang-kurangnya 2 saat",
+          "en": "After at least 2 seconds"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Peraturan 2 saat memberi masa untuk bertindak dan membrek. Tambah jarak dalam keadaan kurang baik.",
+        "en": "The 2-second rule gives time to react and brake. Allow more in poor conditions."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §4.1",
+        "origin": "New",
+        "verify": "VERIFY which conditions the 2-second and 4-second rules apply to",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B07",
+      "section": "B",
+      "topic": "B.following",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Sebuah lori besar di hadapan menghalang pandangan anda. Apakah tindakan yang paling selamat?",
+        "en": "A large lorry ahead blocks your view. What is the safest action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Rapat ke belakang lori supaya mudah memotong",
+          "en": "Close up behind the lorry so it is easier to overtake"
+        },
+        {
+          "id": "b",
+          "bm": "Tambah jarak di belakang lori",
+          "en": "Increase your distance behind the lorry"
+        },
+        {
+          "id": "c",
+          "bm": "Memotong segera walaupun pandangan terhad",
+          "en": "Overtake at once even though your view is limited"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Jarak yang lebih jauh memberi sudut pandangan lebih luas dan lebih masa untuk bertindak.",
+        "en": "A longer gap gives a wider view ahead and more time to react."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §4.1",
+        "origin": "From existing bab3-gap-view (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B08",
+      "section": "B",
+      "topic": "B.overtaking",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Pandangan anda ke hadapan terlindung oleh selekoh. Kenderaan di hadapan bergerak perlahan. Apakah keputusan yang paling selamat?",
+        "en": "Your view ahead is blocked by a bend. The vehicle in front is slow. What is the safest decision?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tunggu sehingga pandangan dan ruang cukup untuk memotong",
+          "en": "Wait until you have enough view and space to overtake"
+        },
+        {
+          "id": "b",
+          "bm": "Memotong dengan cepat sebelum selekoh",
+          "en": "Overtake quickly before the bend"
+        },
+        {
+          "id": "c",
+          "bm": "Bunyikan hon supaya kenderaan itu ke tepi",
+          "en": "Sound the horn so the vehicle moves aside"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Memotong memerlukan pandangan jelas ke hadapan dan ruang untuk kembali ke lorong. Selekoh menghalang kedua-duanya.",
+        "en": "Overtaking needs a clear view ahead and room to return to your lane. A bend blocks both."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §4.2",
+        "origin": "From existing bab3-overtake-view (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B09",
+      "section": "B",
+      "topic": "B.overtaking",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Sebuah kenderaan sedang memotong anda. Apakah tindakan yang betul?",
+        "en": "A vehicle is overtaking you. What is the correct action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kekal di lorong dan jangan menambah kelajuan",
+          "en": "Keep to your lane and do not speed up"
+        },
+        {
+          "id": "b",
+          "bm": "Tambah kelajuan supaya ia tidak dapat memotong",
+          "en": "Speed up so it cannot overtake"
+        },
+        {
+          "id": "c",
+          "bm": "Rapat ke tengah jalan untuk menghalangnya",
+          "en": "Move towards the centre to block it"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Memberi kerjasama kepada kenderaan yang memotong mengurangkan risiko perlanggaran dari hadapan.",
+        "en": "Cooperating with an overtaking vehicle reduces the risk of a head-on collision."
+      },
+      "internal": {
+        "source": "KPP Bab 3 §4.2",
+        "origin": "From existing bab3-being-passed (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B10",
+      "section": "B",
+      "topic": "B.vulnerable",
+      "vehicle": "motorcycle",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda menunggang motosikal. Lori di hadapan memberi isyarat ke kiri di simpang. Apakah tindakan yang paling selamat?",
+        "en": "You are riding a motorcycle. The lorry ahead signals left at a junction. What is the safest action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Potong dari sebelah kiri sebelum lori membelok",
+          "en": "Pass on the left before the lorry turns"
+        },
+        {
+          "id": "b",
+          "bm": "Bunyikan hon dan menyelit di sisi kiri lori",
+          "en": "Sound the horn and filter along the lorry's left side"
+        },
+        {
+          "id": "c",
+          "bm": "Kekal di belakang lori sehingga ia selesai membelok",
+          "en": "Stay behind the lorry until it has turned"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Lori yang membelok ke kiri menggunakan ruang di sebelah kirinya, dan penunggang berada dalam titik butanya.",
+        "en": "A lorry turning left sweeps into the space on its left, and the rider is in its blind spot."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §11.4; Bab 3 §3",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B11",
+      "section": "B",
+      "topic": "B.vulnerable",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": {
+        "src": null,
+        "required": false,
+        "spec": "Optional illustration"
+      },
+      "prompt": {
+        "bm": "Seorang pejalan kaki sudah melangkah ke lintasan zebra di hadapan anda. Apakah tindakan anda?",
+        "en": "A pedestrian has stepped onto the zebra crossing ahead of you. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Bunyikan hon supaya dia menunggu",
+          "en": "Sound the horn so they wait"
+        },
+        {
+          "id": "b",
+          "bm": "Perlahan dan berhenti untuk memberi laluan",
+          "en": "Slow down and stop to give way"
+        },
+        {
+          "id": "c",
+          "bm": "Teruskan kerana dia masih dekat tepi jalan",
+          "en": "Continue because they are still near the kerb"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Pejalan kaki di lintasan mesti diberi laluan. Hon tidak memberi keutamaan kepada pemandu.",
+        "en": "A pedestrian on the crossing must be given way. The horn does not give the driver priority."
+      },
+      "internal": {
+        "source": "KPP Bab 4 §6",
+        "origin": "New",
+        "verify": "Confirm wording in Bab 4 §6",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B12",
+      "section": "B",
+      "topic": "B.vulnerable",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda menghampiri kawasan sekolah ketika waktu murid pulang. Apakah tindakan yang paling sesuai?",
+        "en": "You approach a school area as pupils are leaving. What is the most suitable action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kekalkan kelajuan kerana ada pengawal lalu lintas",
+          "en": "Keep your speed because there is a crossing guard"
+        },
+        {
+          "id": "b",
+          "bm": "Perlahan dan jangka kanak-kanak melintas tiba-tiba",
+          "en": "Slow down and expect children to cross suddenly"
+        },
+        {
+          "id": "c",
+          "bm": "Bunyikan hon berterusan sebagai amaran",
+          "en": "Sound the horn continuously as a warning"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Kanak-kanak sukar menilai kelajuan kenderaan dan mungkin melintas tanpa melihat.",
+        "en": "Children find it hard to judge vehicle speed and may cross without looking."
+      },
+      "internal": {
+        "source": "KPP Bab 4 §6",
+        "origin": "From existing bab4-school (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B13",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "all",
+      "format": "rule_misconception",
+      "image": null,
+      "prompt": {
+        "bm": "Hujan lebat di lebuh raya. Menurut buku KPP, bilakah lampu hazard boleh dinyalakan?",
+        "en": "Heavy rain on the expressway. According to the KPP book, when may hazard lights be switched on?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Hanya dalam situasi kecemasan",
+          "en": "Only in an emergency"
+        },
+        {
+          "id": "b",
+          "bm": "Setiap kali hujan lebat",
+          "en": "Whenever it rains heavily"
+        },
+        {
+          "id": "c",
+          "bm": "Apabila memandu perlahan di lorong kiri",
+          "en": "When driving slowly in the left lane"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Lampu hazard semasa bergerak menyembunyikan isyarat membelok. Gunakan lampu utama untuk kelihatan.",
+        "en": "Hazard lights while moving hide your turn signals. Use headlights to be seen."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (item 8.12, inside bab4-s6.md)",
+        "origin": "New",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B14",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "motorcycle",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda menunggang motosikal di jalan yang basah. Apakah tindakan yang paling selamat?",
+        "en": "You are riding a motorcycle on a wet road. What is the safest action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kekalkan kelajuan supaya motosikal lebih stabil",
+          "en": "Keep your speed so the motorcycle stays stable"
+        },
+        {
+          "id": "b",
+          "bm": "Gunakan brek hadapan sahaja dengan kuat",
+          "en": "Use only the front brake, firmly"
+        },
+        {
+          "id": "c",
+          "bm": "Kurangkan kelajuan dan elakkan membrek secara mengejut",
+          "en": "Reduce speed and avoid braking suddenly"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Jalan basah mengurangkan cengkaman tayar. Kelajuan rendah dan brek yang lembut mengurangkan risiko tergelincir.",
+        "en": "A wet road reduces tyre grip. Lower speed and gentle braking reduce the risk of skidding."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (hujan)",
+        "origin": "New",
+        "verify": "Confirm rider-specific braking advice in textbook",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B15",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Jalan di hadapan ditenggelami air dan kedalamannya tidak jelas. Apakah pilihan yang paling selamat?",
+        "en": "The road ahead is flooded and the depth is unclear. What is the safest choice?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Redah dengan laju supaya enjin tidak mati",
+          "en": "Drive through fast so the engine does not stall"
+        },
+        {
+          "id": "b",
+          "bm": "Ikut kenderaan besar yang sedang meredah",
+          "en": "Follow a large vehicle that is driving through"
+        },
+        {
+          "id": "c",
+          "bm": "Berhenti di tempat selamat dan gunakan laluan lain",
+          "en": "Stop somewhere safe and use another route"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Air yang tidak diketahui kedalamannya boleh menghanyutkan kenderaan atau merosakkan enjin.",
+        "en": "Water of unknown depth can sweep a vehicle away or damage the engine."
+      },
+      "internal": {
+        "source": "KPP Bab 4",
+        "origin": "From existing bab4-flood (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B16",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "all",
+      "format": "situation_to_rule",
+      "image": null,
+      "prompt": {
+        "bm": "Kabus tebal mengehadkan pandangan. Apakah asas untuk menentukan kelajuan anda?",
+        "en": "Thick fog limits your view. What should your speed be based on?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Had laju yang tertera pada papan tanda",
+          "en": "The limit shown on the speed sign"
+        },
+        {
+          "id": "b",
+          "bm": "Jarak yang boleh anda lihat dengan jelas",
+          "en": "How far ahead you can see clearly"
+        },
+        {
+          "id": "c",
+          "bm": "Kelajuan kenderaan di hadapan",
+          "en": "The speed of the vehicle in front"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Anda mesti boleh berhenti dalam jarak yang anda nampak. Had laju ialah maksimum, bukan sasaran.",
+        "en": "You must be able to stop within the distance you can see. A speed limit is a maximum, not a target."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (kabus)",
+        "origin": "From existing bab4-fog (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B17",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Pada waktu malam, anda mengekori kenderaan lain dengan dekat. Bagaimanakah lampu anda patut digunakan?",
+        "en": "At night you are following another vehicle closely. How should you use your lights?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Gunakan lampu rendah supaya tidak menyilaukan pemandu hadapan",
+          "en": "Use dipped beam so you do not dazzle the driver ahead"
+        },
+        {
+          "id": "b",
+          "bm": "Gunakan lampu tinggi supaya pandangan lebih jelas",
+          "en": "Use full beam for a clearer view"
+        },
+        {
+          "id": "c",
+          "bm": "Padamkan lampu kerana lampu kenderaan hadapan mencukupi",
+          "en": "Switch off your lights because the vehicle ahead's lights are enough"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Lampu tinggi menyilaukan pemandu hadapan melalui cermin. Lampu rendah masih membolehkan anda dilihat.",
+        "en": "Full beam dazzles the driver ahead through their mirrors. Dipped beam still lets you be seen."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (malam)",
+        "origin": "From existing bab4-night-beam (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B18",
+      "section": "B",
+      "topic": "B.conditions",
+      "vehicle": "motorcycle",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda akan menunggang motosikal pada waktu malam. Apakah yang paling membantu anda dilihat oleh pengguna lain?",
+        "en": "You will ride a motorcycle at night. What best helps others see you?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Pakaian cerah atau jaket pemantul cahaya",
+          "en": "Bright clothing or a reflective jacket"
+        },
+        {
+          "id": "b",
+          "bm": "Pakaian gelap supaya tidak menyilaukan",
+          "en": "Dark clothing so you do not dazzle anyone"
+        },
+        {
+          "id": "c",
+          "bm": "Bunyikan hon di setiap simpang",
+          "en": "Sound the horn at every junction"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Penunggang lebih sukar dilihat pada waktu malam. Bahan pemantul cahaya memantulkan lampu kenderaan lain.",
+        "en": "Riders are harder to see at night. Reflective material reflects other vehicles' lights."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (item 8.10); Bab 6",
+        "origin": "From existing bab4-visibility (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B19",
+      "section": "B",
+      "topic": "B.highway",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda mula mengantuk ketika memandu di lebuh raya. Apakah pilihan yang paling selamat?",
+        "en": "You start to feel sleepy on the expressway. What is the safest choice?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Buka tingkap dan teruskan perjalanan",
+          "en": "Open the window and keep driving"
+        },
+        {
+          "id": "b",
+          "bm": "Tambah kelajuan supaya cepat sampai",
+          "en": "Speed up to arrive sooner"
+        },
+        {
+          "id": "c",
+          "bm": "Berhenti berehat di kawasan rehat yang selamat",
+          "en": "Stop and rest at a safe rest area"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Mengantuk melambatkan tindak balas. Cara berkesan ialah berhenti dan berehat.",
+        "en": "Drowsiness slows your reactions. The effective remedy is to stop and rest."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (lebuh raya)",
+        "origin": "From existing bab4-fatigue (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B20",
+      "section": "B",
+      "topic": "B.highway",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda memasuki terowong pada waktu siang. Apakah tindakan yang betul?",
+        "en": "You enter a tunnel in daylight. What is the correct action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kekalkan tanpa lampu kerana hari masih siang",
+          "en": "Keep your lights off because it is daytime"
+        },
+        {
+          "id": "b",
+          "bm": "Nyalakan lampu dan kekalkan jarak mengekori yang selamat",
+          "en": "Switch on your lights and keep a safe following distance"
+        },
+        {
+          "id": "c",
+          "bm": "Nyalakan lampu hazard sepanjang terowong",
+          "en": "Use hazard lights through the tunnel"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Penglihatan di dalam terowong terhad. Lampu membantu anda melihat dan dilihat.",
+        "en": "Visibility in a tunnel is limited. Lights help you see and be seen."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (item 5.1–5.3, inside bab4-s6.md)",
+        "origin": "Merges existing bab4-tunnel-lights and -gap",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B21",
+      "section": "B",
+      "topic": "B.emergency",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Tayar kenderaan anda tiba-tiba pancit ketika memandu. Apakah tindakan pertama anda?",
+        "en": "A tyre suddenly deflates while you are driving. What is your first action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tekan brek sekuat-kuatnya dengan serta-merta",
+          "en": "Brake as hard as possible at once"
+        },
+        {
+          "id": "b",
+          "bm": "Pegang stereng dengan kukuh dan perlahan secara beransur",
+          "en": "Hold the steering firmly and slow down gradually"
+        },
+        {
+          "id": "c",
+          "bm": "Pusingkan stereng ke tepi jalan dengan segera",
+          "en": "Steer sharply to the roadside at once"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Membrek atau membelok secara mengejut boleh menyebabkan hilang kawalan. Kawal stereng dahulu.",
+        "en": "Sudden braking or steering can make you lose control. Control the steering first."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (kerosakan)",
+        "origin": "From existing bab4-puncture (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B22",
+      "section": "B",
+      "topic": "B.emergency",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Kenderaan anda rosak tetapi masih boleh dialihkan. Apakah tindakan awal yang sesuai?",
+        "en": "Your vehicle breaks down but can still be moved. What is a suitable first action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Alihkan ke tempat selamat, beri amaran dan hubungi bantuan",
+          "en": "Move it somewhere safe, warn others and call for help"
+        },
+        {
+          "id": "b",
+          "bm": "Tinggalkan di lorong dan cari bantuan",
+          "en": "Leave it in the lane and go for help"
+        },
+        {
+          "id": "c",
+          "bm": "Baiki kenderaan di lorong jalan",
+          "en": "Repair it in the traffic lane"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Kenderaan di lorong ialah bahaya kepada orang lain. Alihkan dahulu, kemudian beri amaran.",
+        "en": "A vehicle in a lane endangers others. Move it first, then warn traffic."
+      },
+      "internal": {
+        "source": "KPP Bab 4 (kerosakan); Bab 6",
+        "origin": "From existing bab4-breakdown (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B23",
+      "section": "B",
+      "topic": "B.equipment",
+      "vehicle": "motorcycle",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda memakai topi keledar tetapi talinya longgar. Apakah yang perlu dilakukan sebelum menunggang?",
+        "en": "You are wearing a helmet but the strap is loose. What should you do before riding?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Teruskan kerana topi keledar sudah dipakai",
+          "en": "Carry on because the helmet is on"
+        },
+        {
+          "id": "b",
+          "bm": "Ikat tali hanya apabila menunggang laju",
+          "en": "Fasten it only when riding fast"
+        },
+        {
+          "id": "c",
+          "bm": "Ikat tali dengan kemas di bawah dagu",
+          "en": "Fasten the strap securely under your chin"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Topi keledar yang tidak diikat boleh tercabut semasa perlanggaran dan tidak melindungi kepala.",
+        "en": "An unfastened helmet can come off in a crash and will not protect your head."
+      },
+      "internal": {
+        "source": "KPP Bab 6 (peralatan penunggang, in bab6-s8.md)",
+        "origin": "From existing bab6-helmet (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B24",
+      "section": "B",
+      "topic": "B.equipment",
+      "vehicle": "all",
+      "format": "rule_misconception",
+      "image": null,
+      "prompt": {
+        "bm": "Kereta anda mempunyai ABS. Pernyataan manakah yang BETUL?",
+        "en": "Your car has ABS. Which statement is TRUE?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "ABS membolehkan kereta berhenti serta-merta",
+          "en": "ABS lets the car stop instantly"
+        },
+        {
+          "id": "b",
+          "bm": "ABS membolehkan anda mengekori lebih rapat",
+          "en": "ABS lets you follow more closely"
+        },
+        {
+          "id": "c",
+          "bm": "Jarak selamat masih diperlukan kerana ABS ada batasnya",
+          "en": "A safe distance is still needed because ABS has limits"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "ABS membantu mengelak roda terkunci supaya anda boleh mengawal stereng, tetapi tidak menghapuskan jarak berhenti.",
+        "en": "ABS helps stop the wheels locking so you can still steer, but it does not remove stopping distance."
+      },
+      "internal": {
+        "source": "KPP Bab 6 §6",
+        "origin": "From existing bab6-abs-limit (KEEP)",
+        "verify": "",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "B25",
+      "section": "B",
+      "topic": "B.emergency",
+      "vehicle": "all",
+      "format": "situation_to_action",
+      "image": null,
+      "prompt": {
+        "bm": "Anda tiba di tempat kemalangan dan ada mangsa cedera parah. Apakah tindakan yang paling sesuai?",
+        "en": "You arrive at a crash with a seriously injured person. What is the most suitable action?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Alihkan mangsa ke kereta anda dan bawa ke hospital",
+          "en": "Move the casualty into your car and drive to hospital"
+        },
+        {
+          "id": "b",
+          "bm": "Pastikan kawasan selamat dan hubungi 999 segera",
+          "en": "Make the scene safe and call 999 at once"
+        },
+        {
+          "id": "c",
+          "bm": "Ambil gambar kejadian terlebih dahulu",
+          "en": "Take photos of the scene first"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Keselamatan tempat kejadian dan bantuan kecemasan didahulukan. Mengalihkan mangsa cedera parah boleh memburukkan kecederaan.",
+        "en": "Scene safety and emergency help come first. Moving a seriously injured person can worsen injuries."
+      },
+      "internal": {
+        "source": "KPP Bab 6 (bantuan kecemasan, in bab6-s7.md)",
+        "origin": "New",
+        "verify": "Confirm textbook guidance on not moving casualties",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+@theme {
+  /* Palette from the DriveJe! pitch deck. */
+  --color-brand-yellow: #ffde59;
+  --color-brand-yellow-light: #ffe373;
+  --color-brand-yellow-lighter: #ffeea0;
+  --color-brand-cream: #fff8dd;
+  --color-brand-muted: #545454;
+  --color-brand-orange: #ff8315;
+  --color-brand-black: #000000;
+  --color-brand-blue: #3b82f6;
+  --color-brand-paper: #faf9f4;
+
+  /* Learning Hub-owned tokens: additive so the feature does not restyle landing pages. */
+  --color-learning-background: #faf9f4;
+  --color-learning-surface-muted: #f3f1e8;
+  --color-learning-text: #000000;
+  --color-learning-text-muted: #57534e;
+  --color-learning-text-soft: #78716c;
+  --color-learning-border: rgb(0 0 0 / 0.1);
+
+  /* Soft, diffuse depth instead of hard offset shadows. */
+  --shadow-soft: 0 1px 2px rgb(0 0 0 / 0.04), 0 10px 28px -10px rgb(0 0 0 / 0.14);
+  --shadow-lift: 0 2px 6px rgb(0 0 0 / 0.06), 0 24px 48px -16px rgb(0 0 0 / 0.22);
+
+  /* Explicit fallbacks keep the portal readable when Google Fonts cannot be reached (offline or restricted networks). */
+  --font-sans: var(--font-inter), Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-plus-jakarta-sans), "Plus Jakarta Sans", "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mock: var(--font-manrope);
+}
+
+/* Surfaces. `glass` is for panels sitting on brand yellow: the deck's cream, translucent, so the yellow reads through.
+   `surface` is for cards on the white/paper sections, where glass would just look washed out. Both use a 1px hairline
+   and soft depth rather than outlines and offset shadows. */
+@utility glass {
+  background-color: rgb(255 248 221 / 0.72);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  backdrop-filter: blur(16px) saturate(1.15);
+  border: 1px solid rgb(255 255 255 / 0.7);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Visitors who ask for less transparency get the same panels, frosted solid. */
+@custom-variant solid (@media (prefers-reduced-transparency: reduce));
+
+@media (prefers-reduced-transparency: reduce) {
+  .glass {
+    background-color: var(--color-brand-cream);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .glass {
+    background-color: var(--color-brand-cream);
+    border-color: rgb(0 0 0 / 0.45);
+  }
+}
+
+@utility surface {
+  background-color: #fff;
+  border: 1px solid rgb(0 0 0 / 0.08);
+  box-shadow: var(--shadow-soft);
+}
+
+/* A single element wider than the phone viewport used to widen the whole document,
+   leaving every full-bleed section painting short of the right edge. `clip` contains
+   that without creating a scroll container, so the Learning Hub's sticky header still
+   sticks. */
+html,
+body {
+  overflow-x: clip;
+}
+
+body {
+  @apply bg-brand-paper text-brand-black font-sans;
+}
+
+::selection {
+  @apply bg-brand-black text-brand-yellow;
+}
+
+@layer base {
+  /* Feedback lands on the press, not the release: a control dips the instant it is touched, so a tap on a
+     phone is acknowledged before the finger lifts. Inline text links are unaffected (scale does not apply to
+     inline boxes), and the dip replaces the grey iOS tap flash on buttons. Utilities can still override it. */
+  :where(button:not(:disabled), a[href]):active {
+    scale: 0.97;
+  }
+
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Disclosures (the FAQ, lesson notes) open and close with their height rather than snapping, and a second
+   tap mid-way reverses from wherever the panel is. Browsers without these features keep the instant toggle. */
+@supports selector(::details-content) {
+  @media (prefers-reduced-motion: no-preference) {
+    :root {
+      interpolate-size: allow-keywords;
+    }
+
+    details::details-content {
+      block-size: 0;
+      overflow: clip;
+      transition:
+        block-size 320ms cubic-bezier(0.32, 0.72, 0, 1),
+        content-visibility 320ms allow-discrete;
+    }
+
+    details[open]::details-content {
+      block-size: auto;
+    }
+  }
+}
+
+/* The menu card grows out of the button that opened it and shrinks back into it, so it leaves the way it
+   came (--menu-origin is the button's centre in the card's own coordinates). Transitions rather than
+   keyframes: tapping the button again mid-way reverses from wherever the card is. */
+.menu-card {
+  transform-origin: var(--menu-origin, 2rem -1.5rem);
+  transition:
+    scale 420ms cubic-bezier(0.32, 0.72, 0, 1),
+    opacity 220ms ease-out;
+}
+
+.menu-scrim {
+  transition: opacity 300ms ease-out;
+}
+
+@starting-style {
+  .menu-card {
+    scale: 0.6;
+    opacity: 0;
+  }
+
+  .menu-scrim {
+    opacity: 0;
+  }
+}
+
+[data-closing] .menu-card {
+  scale: 0.6;
+  opacity: 0;
+  transition-duration: 260ms, 200ms;
+  transition-timing-function: cubic-bezier(0.32, 0.72, 0, 1), ease-in;
+}
+
+[data-closing] .menu-scrim {
+  opacity: 0;
+  transition-duration: 260ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-card,
+  [data-closing] .menu-card {
+    scale: none;
+    transition: opacity 180ms ease;
+  }
+
+  @starting-style {
+    .menu-card {
+      scale: none;
+    }
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes drive-across {
+  from {
+    translate: -160px 0;
+  }
+  to {
+    translate: calc(100cqw + 160px) 0;
+  }
+}
+
+@keyframes road-dashes {
+  to {
+    background-position-x: -96px;
+  }
+}
+
+@keyframes menu-item-in {
+  from {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes vs-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-30deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.15) rotate(-4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-8deg);
+  }
+}
+
+/* Self-walkthrough: each beat's screen acts itself out. --d is the delay at 1x speed;
+   the stage sets --wt-speed and data-wt-paused freezes everything mid-beat. */
+@keyframes wt-caption {
+  from {
+    opacity: 0;
+    translate: 0 10px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes wt-screen {
+  from {
+    opacity: 0;
+    translate: 24px 0;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes wt-show {
+  from {
+    opacity: 0;
+    translate: 0 4px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes wt-pop-in {
+  0% {
+    opacity: 0;
+    scale: 0.4;
+  }
+  70% {
+    opacity: 1;
+    scale: 1.1;
+  }
+  100% {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes wt-drop-in {
+  from {
+    opacity: 0;
+    translate: 0 -14px;
+  }
+  to {
+    opacity: 1;
+    translate: 0 0;
+  }
+}
+
+@keyframes wt-hide {
+  to {
+    opacity: 0;
+  }
+}
+
+.wt-in,
+.wt-pop,
+.wt-drop,
+.wt-fade-out {
+  animation: wt-show 320ms ease-out both;
+  animation-delay: calc(var(--d, 0ms) / var(--wt-speed, 1));
+}
+
+.wt-pop {
+  animation-name: wt-pop-in;
+}
+
+.wt-drop {
+  animation-name: wt-drop-in;
+  animation-duration: 450ms;
+}
+
+.wt-fade-out {
+  animation-name: wt-hide;
+  animation-duration: 250ms;
+}
+
+[data-wt-paused] :is(.wt-in, .wt-pop, .wt-drop, .wt-fade-out) {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wt-in,
+  .wt-pop,
+  .wt-drop {
+    animation: none;
+  }
+
+  .wt-fade-out {
+    animation: none;
+    opacity: 0;
+  }
+}

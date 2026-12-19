@@ -1,0 +1,8 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "app-beta": false,
+      "school-portal": false
+    }
+  }
+}

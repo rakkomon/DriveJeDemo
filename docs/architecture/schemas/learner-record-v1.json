@@ -1,0 +1,355 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://driveje.com/schemas/learner-record/v1.json",
+  "title": "DriveJe Standard Learner Record",
+  "version": "1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "learnerRef"
+  ],
+  "properties": {
+    "learnerRef": {
+      "type": "string",
+      "maxLength": 128,
+      "title": "Learner reference",
+      "x-group": "identity",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "fullName": {
+      "type": "string",
+      "maxLength": 100,
+      "title": "Full name (as on the document)",
+      "x-group": "identity",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "documentType": {
+      "type": "string",
+      "enum": [
+        "",
+        "ic",
+        "passport"
+      ],
+      "maxLength": 8,
+      "title": "Document type",
+      "x-group": "identity",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "documentNumber": {
+      "type": "string",
+      "maxLength": 20,
+      "title": "Document number (IC or passport)",
+      "x-group": "identity",
+      "x-sensitive": true,
+      "x-tracked": true
+    },
+    "dateOfBirth": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "Date of birth",
+      "x-group": "identity",
+      "x-sensitive": true,
+      "x-tracked": true
+    },
+    "gender": {
+      "type": "string",
+      "enum": [
+        "",
+        "M",
+        "F"
+      ],
+      "maxLength": 1,
+      "title": "Gender",
+      "x-group": "identity",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "nationality": {
+      "type": "string",
+      "maxLength": 60,
+      "title": "Nationality",
+      "x-group": "identity",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "phone": {
+      "type": "string",
+      "pattern": "^(\\+[1-9]\\d{7,14})?$",
+      "maxLength": 20,
+      "title": "Phone",
+      "x-group": "contact",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "email": {
+      "type": "string",
+      "maxLength": 254,
+      "title": "Email",
+      "x-group": "contact",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "address1": {
+      "type": "string",
+      "maxLength": 500,
+      "title": "Address line 1",
+      "x-group": "contact",
+      "x-sensitive": true,
+      "x-tracked": true
+    },
+    "address2": {
+      "type": "string",
+      "maxLength": 200,
+      "title": "Address line 2",
+      "x-group": "contact",
+      "x-sensitive": true,
+      "x-tracked": false
+    },
+    "postcode": {
+      "type": "string",
+      "maxLength": 5,
+      "title": "Postcode",
+      "x-group": "contact",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "city": {
+      "type": "string",
+      "maxLength": 100,
+      "title": "City",
+      "x-group": "contact",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "state": {
+      "type": "string",
+      "maxLength": 60,
+      "title": "State",
+      "x-group": "contact",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "school": {
+      "type": "string",
+      "maxLength": 100,
+      "title": "School",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "licenceClass": {
+      "type": "string",
+      "enum": [
+        "",
+        "D",
+        "DA",
+        "B2",
+        "BFULL"
+      ],
+      "maxLength": 8,
+      "title": "Licence class",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "packageCode": {
+      "type": "string",
+      "maxLength": 128,
+      "title": "Package code",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "packageVersion": {
+      "type": "string",
+      "maxLength": 128,
+      "title": "Package version",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "enrolmentDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "Enrolment date",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "currentStage": {
+      "type": "string",
+      "enum": [
+        "",
+        "registered",
+        "kpp01_theory",
+        "kpp01_computer",
+        "ldl",
+        "kpp02",
+        "kpp03",
+        "qti",
+        "jpj",
+        "pdl",
+        "retake"
+      ],
+      "maxLength": 20,
+      "title": "Current stage",
+      "x-group": "course",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "kpp01ClassDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "KPP01 class date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "computerTestDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "Computer test date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "computerTestResult": {
+      "type": "string",
+      "enum": [
+        "",
+        "passed",
+        "failed"
+      ],
+      "maxLength": 8,
+      "title": "Computer test result",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "ldlNumber": {
+      "type": "string",
+      "maxLength": 30,
+      "title": "LDL number",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "ldlIssuedOn": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "LDL issue date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "ldlExpiresOn": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "LDL expiry date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "kpp02Hours": {
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+)?$",
+      "maxLength": 8,
+      "title": "KPP02 hours logged",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "kpp03Hours": {
+      "type": "string",
+      "pattern": "^\\d+(\\.\\d+)?$",
+      "maxLength": 8,
+      "title": "KPP03 hours logged",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "qtiDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "Pre-test / QTI date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "jpjTestDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "JPJ test date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "jpjTestResult": {
+      "type": "string",
+      "enum": [
+        "",
+        "passed",
+        "failed"
+      ],
+      "maxLength": 8,
+      "title": "JPJ test result",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "pdlDate": {
+      "type": "string",
+      "pattern": "^(\\d{4}-\\d{2}-\\d{2})?$",
+      "maxLength": 10,
+      "title": "PDL date",
+      "x-group": "milestones",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "amountDueSen": {
+      "type": "string",
+      "pattern": "^\\d+$",
+      "maxLength": 12,
+      "title": "Total due (sen)",
+      "x-group": "money",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "amountPaidSen": {
+      "type": "string",
+      "pattern": "^\\d+$",
+      "maxLength": 12,
+      "title": "Total paid (sen)",
+      "x-group": "money",
+      "x-sensitive": false,
+      "x-tracked": true
+    },
+    "assignedInstructor": {
+      "type": "string",
+      "maxLength": 100,
+      "title": "Assigned instructor",
+      "x-group": "other",
+      "x-sensitive": false,
+      "x-tracked": false
+    },
+    "officeNotes": {
+      "type": "string",
+      "maxLength": 500,
+      "title": "Office notes",
+      "x-group": "other",
+      "x-sensitive": false,
+      "x-tracked": false
+    }
+  }
+}

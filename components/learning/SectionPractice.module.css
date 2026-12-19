@@ -1,0 +1,17 @@
+.questionImage{display:block;width:200px;max-width:100%;height:200px;object-fit:contain;margin:0 auto 24px;background:#fff;border-radius:12px;padding:8px}
+.optionImage{display:block;width:128px;height:128px;max-width:100%;object-fit:contain;background:#fff;border-radius:8px;padding:6px}
+.optionBody{display:block;min-width:0;flex:1;overflow-wrap:anywhere}
+.answerLabel{display:block;margin-top:8px;font-size:12px}
+.choice[aria-pressed=true]{outline:3px solid #0b0b0b;outline-offset:2px}
+.placeholder{display:flex;min-width:96px;min-height:96px;padding:16px;background:#eee9de;border-radius:12px;align-items:center;justify-content:center}
+.timer{position:sticky;top:76px;z-index:20;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;background:#ffde59;border:1px solid rgb(0 0 0 / .12);border-radius:14px;padding:12px 16px;font-weight:800;margin-bottom:20px}
+.mock.mock{overflow:clip}
+.mock.mock h2{scroll-margin-top:160px}
+.timer output{font-variant-numeric:tabular-nums;font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(44px,1fr));gap:8px;margin:16px 0 24px}
+.grid button{min-height:44px;border:1px solid rgb(0 0 0 / .12);border-radius:10px;font-weight:700;background:white}
+.grid button[data-answered=true]{background:#ffde59}
+.grid button[data-flagged=true]{border-style:dashed}
+.grid button[aria-current=true]{outline:3px solid #0b0b0b;outline-offset:2px}
+.confirmation{border:1px solid rgb(0 0 0 / .12);border-radius:18px;background:#fff;padding:20px;margin-top:24px}
+.link{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;margin-top:20px}

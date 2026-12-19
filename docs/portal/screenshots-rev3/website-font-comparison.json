@@ -1,0 +1,45 @@
+[
+  {
+    "route": "/",
+    "actualUrl": "http://localhost:4180/",
+    "pixelsIdentical": true,
+    "geometryIdentical": false,
+    "loadedFonts": [
+      "Inter",
+      "Inter Fallback",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans Fallback",
+      "Manrope",
+      "Manrope",
+      "Manrope",
+      "Manrope Fallback"
+    ]
+  },
+  {
+    "route": "/app",
+    "actualUrl": "http://localhost:4180/app",
+    "pixelsIdentical": true,
+    "geometryIdentical": true,
+    "loadedFonts": [
+      "Inter",
+      "Inter Fallback",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans Fallback"
+    ]
+  },
+  {
+    "route": "/app/schools/metro-puchong",
+    "actualUrl": "http://localhost:4180/app/schools/metro-puchong",
+    "pixelsIdentical": true,
+    "geometryIdentical": true,
+    "loadedFonts": [
+      "Inter",
+      "Inter Fallback",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans",
+      "Plus Jakarta Sans Fallback"
+    ]
+  }
+]

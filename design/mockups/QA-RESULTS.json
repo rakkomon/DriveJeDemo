@@ -1,0 +1,105 @@
+{
+  "checkedAt": "2026-11-12",
+  "presentationChecks": [
+    "proportional funnel",
+    "accepted-only intake actions",
+    "full-height sidebar",
+    "pinned phone navigation at two scroll positions",
+    "clean wording and navigation on all pages",
+    "clean export dialog"
+  ],
+  "screenshots": 25,
+  "browser": "Local Microsoft Edge / Playwright",
+  "firebase": false,
+  "externalRequests": 0,
+  "pageErrors": [],
+  "results": [
+    {
+      "page": "index",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1469,
+      "title": "Design contents · DriveJe design"
+    },
+    {
+      "page": "analytics",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1947,
+      "title": "Analytics · DriveJe design"
+    },
+    {
+      "page": "pipeline",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1157,
+      "title": "Licence pipeline · DriveJe design"
+    },
+    {
+      "page": "inbox",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 967,
+      "title": "Booking inbox · DriveJe design"
+    },
+    {
+      "page": "learner",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1523,
+      "title": "Learner detail · DriveJe design"
+    },
+    {
+      "page": "export",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1400,
+      "title": "Management system export · DriveJe design"
+    },
+    {
+      "page": "automations",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1441,
+      "title": "Automations · DriveJe design"
+    },
+    {
+      "page": "settings",
+      "viewport": "1440x900",
+      "width": 1440,
+      "scrollWidth": 1440,
+      "height": 1258,
+      "title": "School settings · DriveJe design"
+    },
+    {
+      "page": "instructor-today",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 1293,
+      "title": "Instructor Today · DriveJe design"
+    },
+    {
+      "page": "learner-register",
+      "viewport": "390x844",
+      "width": 390,
+      "scrollWidth": 390,
+      "height": 1377,
+      "title": "Learner registration · DriveJe design"
+    }
+  ],
+  "interactions": [
+    "analytics empty state",
+    "inbox accept",
+    "audited fictional reveal",
+    "blocked vendor export",
+    "local automation toggle"
+  ]
+}

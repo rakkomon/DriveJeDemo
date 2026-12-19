@@ -1,0 +1,6 @@
+import {whatsappNudge} from '@/lib/server/commands/nudges';
+import {handlePortal,json,readBody} from '@/lib/server/portalHttp';
+import {requirePortalStaff} from '@/lib/server/portalAuth';
+import {readRegistration,saveRegistration,revealRegistration,publishRegistrationSchema} from '@/lib/server/commands/registration';
+export async function GET(request){return handlePortal(async services=>json(await readRegistration({db:services.db,actor:await requirePortalStaff(request,services,'schoolAdmin'),id:new URL(request.url).searchParams.get('id'),admin:true})));}
+export async function POST(request){return handlePortal(async services=>{const actor=await requirePortalStaff(request,services,'schoolAdmin'),payload=await readBody(request),input={db:services.db,actor,payload,admin:true,idempotencyKey:request.headers.get('idempotency-key')};return json(await(payload.action==='nudge'?whatsappNudge({...input,websiteOrigin:process.env.WEBSITE_ORIGIN||((process.env.FIREBASE_TARGET||'emulator')==='emulator'?'http://localhost:4180':'')}):payload.action==='schema'?publishRegistrationSchema({...input,payload:payload.schema}):payload.action==='reveal'?revealRegistration(input):saveRegistration(input)));});}

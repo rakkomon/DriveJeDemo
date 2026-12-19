@@ -1,0 +1,38 @@
+# Future release runbook
+Target week 30 November–4 December 2026. Currently only www.driveje.com is deployed. The approved future portal address is portal.driveje.com on Vercel. These are future operator actions, not deployment authorization.
+
+## Before go-live week
+Website and portal run on localhost against confirmed staging driveje-school-portal. Nothing goes to Vercel. Before EVERY staging Firestore rules/index deployment, ask the owner with project, diff and passing tests; wait for yes. Keep learner profile/progress/quote/review writes compatible and signup behavior intact.
+Run the outbox worker only against emulators with fake email delivery. Staging outbox stays pending/disabled. No Cloud Functions provisioning, Blaze upgrade or Resend setup until go-live. App Check is monitor-only throughout the pilot, including APIs.
+
+## Go-live sequence
+1. STOP before any go-live step and ask the owner to confirm with Gerald the Vercel production branch and deployed SHA for www.driveje.com. Provisional website-demo-launch ede7f1f remains TO CONFIRM. Do not push to that production branch; agree the reviewed deployment source and app separation first.
+2. Review staging acceptance, dependency findings, missing Metro inputs and rollback artifacts. Needs Metro's answer for payment stages, recipient contacts, capacity, fleet/roster, holiday closures, lesson length and manual deadline policy. Pilot learner total is Metro pre-tax price plus 8% SST, with zero DriveJe fee. No publication using guessed values.
+3. Ask for Vercel portal project/domain setup and production environment changes in this week. Configure portal.driveje.com with server-only credentials; rebuild for browser variable changes. Configure Google/email link and authorized domain while retaining website Auth providers. Confirm localhost staging origins separately.
+4. Implement and test production guards first: emulator default; portal:dev rejects production; deployed production server requires explicit target/allow flags and approved deployment context. Operator production mode requires current authorization, explicit project+operation and interactive typed confirmation; reject unattended confirmation. Existing scripts currently refuse production.
+5. Owner creates a minimally privileged service-account key on go-live day, stores it outside the repository and supplies its path locally without exposing its contents. Run authorized operator tasks with typed confirmation. In a same-day cleanup checklist, DELETE/REVOKE that key in Google/Firebase console even if setup fails, verify revocation, and remove the local file. No key is copied into docs, Git, logs, chat or backup. Do not use this temporary operator key as the persistent Vercel runtime credential; keep runtime credentials separate and server-only. Managed-identity runner is deferred.
+6. Save deployed production rules/indexes and known-good application SHAs in an operator-controlled rollback location. Execute the additive rollout after explicit approval. Wait for indexes, then smoke-test signup and existing learner writes. Staging retests still require a fresh yes for every rules/index deployment. Move learner writes to server APIs after the pilot.
+7. Run reviewed production-safe school setup with --school metro --name "Metro Driving Academy" --email contact.driveje@gmail.com. Preserve existing public school data. Import approved Metro configuration with dry-run, version checks, repeat-safe writes and no TO_CONFIRM publication. DriveJe validates setup and invites Metro staff.
+8. Ask for Blaze billing, Cloud Functions v2 worker/sweeper in asia-southeast1 and Resend setup. Review costs in costs.md. Use managed runtime identities for workers where platform-provided; this does not change the owner's temporary operator-key workflow. Verify sender DNS SPF/DKIM and DMARC monitoring; test Gmail/Outlook, failures and receipts. Fresh production outbox only; never replay staging test backlog into production mail.
+9. Verify payment/booking/assignment mail, inbox action counts, mobile Today and Excel exports. Identity access is restricted to authorized Metro school admins; inclusion in export requires explicit choice and a separate audit event. Instructors and ordinary exports omit identity numbers. No document photos.
+10. Smoke-test website signup/progress/reviews, booking → Metro inbox → acceptance → manual payment → receipt → instructor acceptance → lesson scheduling. Verify races, depleted hours, LDL, tenant isolation, deactivation, delivery retries and rollback. Monitor App Check signals but do not enforce it or reject users for missing tokens during the pilot.
+11. Owner gives final release approval. Record support owner and Metro contact. Track failed commands, auth-sync backlog, outbox failures and usage. Retire the temporary operator key that same day and record completion without retaining the secret.
+
+Rollback pauses new affected mutations and mail dispatch, preserves read access, restores compatible application/rules versions and reconciles durable outbox/ledger state. Do not erase receipts or disable shared Auth providers. Identity-sensitive data receives restricted access throughout rollback.
+
+
+## 12 November owner corrections
+
+- Stop and ask before go-live: confirm deployed website branch with Aldo/Gerald.
+- Inventory demo:true and explicit team test record IDs; show archive manifest/counts and obtain Harresh approval before archiving. No blanket deletion and no older-format learner migration.
+- Confirm existing Metro Puchong school ID (metro-puchong is TO_CONFIRM) and Subang existence/ID; reuse records and preserve photos, google, perks, coords and all other public listing fields. Never bootstrap a duplicate Metro.
+- Obtain approval for Blaze upgrade; configure a budget alert (not a spend cap) and required composite indexes before release. Preserve users self-write/learnProgress, quoteRequests create, reviews create in rules regression tests.
+- Use a short-lived production operator key created on go-live day, outside the repository, and revoke/delete it the same day. Every production change requires separate approval.
+- Reviewed generic Excel exports are supported without a vendor template. Claim MyDiims compatibility only after approved mapping and an import round-trip test.
+
+## Production region and enrolment summaries (P8)
+
+- **Confirm the Firestore location** of `driveje-9fb19` (Firebase console → Firestore → database details, or `gcloud firestore databases describe --project driveje-9fb19`, read-only). TO_CONFIRM: not checked from the pilot laptops.
+- **Set the Vercel function region to match**, for example `"regions": ["sin1"]` for `asia-southeast1`. Aldo owns deployment and `vercel.json`; this repository does not change it.
+- **Why:** every Firestore read in a server command is a network round trip from the function to the database. A function in a US region talking to a Singapore database adds roughly 150–250 ms per sequential read, which dwarfs everything measured in `docs/portal/perf-baseline.md`.
+- **Enrolment summaries:** new code writes `enrolments/{id}.summary` in the same transaction as every change it mirrors, and screens fall back to the old reads (logging `summaryMissing`) for records without one, so the release is safe before any backfill. After the release, with the owner's separate approval, backfill production records with a reviewed one-off run of `backfillEnrolmentSummary` from `scripts/ops/backfill-enrolment-summary.mjs` (that script itself refuses `--apply` outside emulator and staging): rehearse on staging first, record the dry-run counts, apply, then confirm a second dry run reports everything `upToDate`.

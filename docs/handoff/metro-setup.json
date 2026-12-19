@@ -1,0 +1,288 @@
+{
+  "_source": "Metro Driving Academy onboarding form DRJ-OF-001, received 6 November 2026. Items marked TO_CONFIRM are blank or 'kindly assist to confirm' on the form.",
+  "school": {
+    "id": "TO_CONFIRM",
+    "registeredName": "Metro Driving Academy Sdn. Bhd.",
+    "displayName": "Metro Driving Academy",
+    "ssmNumber": "TO_CONFIRM",
+    "jpjLicence": {
+      "number": "TO_CONFIRM",
+      "issued": "TO_CONFIRM",
+      "expires": "TO_CONFIRM"
+    },
+    "instructorLanguages": [
+      "ms",
+      "en"
+    ],
+    "pickupService": true,
+    "facilities": [
+      "Own circuit (driving and riding)",
+      "Air-conditioned classroom",
+      "Simulator",
+      "Waiting area",
+      "Surau",
+      "Parking",
+      "Canteen (free food and drinks throughout the course)"
+    ],
+    "awards": [
+      "Best Driving Academy Award (JPJ)",
+      "5-Star Rated Driving Academy (JPJ)",
+      "Accredited Training Center & Safety Recognitions (MIROS)"
+    ],
+    "firstDayChecklist": [
+      "2 photocopies of NRIC / ID / passport",
+      "2 photocopies of existing licence (if any)",
+      "Registration payment",
+      "2 licence-size photos with white background",
+      "Follow campus dress code"
+    ],
+    "bookingAlerts": "TO_CONFIRM",
+    "contacts": "TO_CONFIRM: per campus, registration office, main contact, and one person in charge per licence class"
+  },
+  "computerTest": [
+    {
+      "days": [
+        "mon",
+        "tue",
+        "wed"
+      ],
+      "start": "09:00",
+      "end": "16:00",
+      "transport": true
+    },
+    {
+      "days": [
+        "sat",
+        "sun"
+      ],
+      "start": "09:00",
+      "end": "16:00",
+      "transport": false
+    }
+  ],
+  "lessons": {
+    "sessionLength": "TO_CONFIRM",
+    "slots": "Flexible by instructor availability within campus hours",
+    "days": [
+      "mon",
+      "tue",
+      "wed",
+      "thu",
+      "fri",
+      "sat",
+      "sun"
+    ]
+  },
+  "sstRate": 0.08,
+  "packages": [
+    {
+      "id": "da-until-pass",
+      "name": "Automatic Car Licence (DA), Until Pass",
+      "licenceClass": "DA",
+      "transmission": "auto",
+      "priceBeforeSstSen": 350000,
+      "priceVariants": [],
+      "practicalHours": {
+        "paid": 16,
+        "free": 4,
+        "total": 20
+      },
+      "timeToComplete": "7 to 10 weeks (peak season up to 3 to 5 months)",
+      "untilPass": true,
+      "vehicle": "Proton Iriz",
+      "paymentStages": "TO_CONFIRM"
+    },
+    {
+      "id": "b2-until-pass",
+      "name": "Motorcycle Licence (B2), Until Pass",
+      "licenceClass": "B2",
+      "transmission": "manual",
+      "priceBeforeSstSen": 80000,
+      "priceVariants": [
+        {
+          "condition": "learnerHasNoMyKad",
+          "priceBeforeSstSen": 90000
+        }
+      ],
+      "practicalHours": {
+        "min": 22,
+        "max": 26
+      },
+      "timeToComplete": "7 to 10 weeks (peak up to 10 to 12 weeks)",
+      "untilPass": true,
+      "vehicle": "Honda EX5",
+      "paymentStages": "TO_CONFIRM"
+    },
+    {
+      "id": "b-full-until-pass",
+      "name": "Superbike Licence (B Full), Until Pass",
+      "licenceClass": "B",
+      "transmission": "manual",
+      "priceBeforeSstSen": 130000,
+      "priceVariants": [
+        {
+          "condition": "holdsB2UnderTenYears",
+          "priceBeforeSstSen": 90000
+        }
+      ],
+      "practicalHours": {
+        "min": 22,
+        "max": 26
+      },
+      "timeToComplete": "7 to 10 weeks (peak up to 10 to 12 weeks)",
+      "untilPass": true,
+      "vehicle": "Kawasaki Z650",
+      "paymentStages": "TO_CONFIRM"
+    }
+  ],
+  "extras": [
+    {
+      "id": "extra-lesson",
+      "name": "Extra lesson (2 hours)",
+      "priceBeforeSstSen": 30000,
+      "status": "TO_CONFIRM"
+    },
+    {
+      "id": "refresher",
+      "name": "Refresher course",
+      "priceBeforeSstSen": 30000,
+      "plusSst": true,
+      "status": "TO_CONFIRM"
+    },
+    {
+      "id": "qti-trial",
+      "name": "QTI test trial",
+      "priceBeforeSstSen": 10000,
+      "status": "TO_CONFIRM"
+    },
+    {
+      "id": "door-step-pickup",
+      "name": "Door-step pickup",
+      "priceBeforeSstSen": "TO_CONFIRM",
+      "status": "TO_CONFIRM"
+    },
+    {
+      "id": "test-retake",
+      "name": "Test retake",
+      "priceBeforeSstSen": 0,
+      "note": "Free for Metro students",
+      "status": "TO_CONFIRM"
+    }
+  ],
+  "lateCancellation": "Case by case",
+  "locations": [
+    {
+      "id": "subang",
+      "name": "Metro Driving Academy (Subang)",
+      "address": "Lot 3509, Seksyen U6, Kampung Melayu Subang, 40150 Shah Alam, Selangor",
+      "area": "Subang / Shah Alam",
+      "ownCircuit": true,
+      "openingHours": {
+        "mon": [
+          "08:00",
+          "16:00"
+        ],
+        "tue": [
+          "08:00",
+          "16:00"
+        ],
+        "wed": [
+          "08:00",
+          "16:00"
+        ],
+        "thu": [
+          "08:00",
+          "16:00"
+        ],
+        "fri": [
+          "08:00",
+          "16:00"
+        ],
+        "sat": [
+          "08:00",
+          "16:00"
+        ],
+        "sun": [
+          "08:00",
+          "16:00"
+        ]
+      },
+      "publicHolidays": "TO_CONFIRM",
+      "kpp01": {
+        "days": [
+          "sat",
+          "sun"
+        ],
+        "start": "10:00",
+        "end": "16:00",
+        "hours": 6,
+        "seatLimit": "TO_CONFIRM"
+      },
+      "jpjPracticalTest": {
+        "pattern": "weekly",
+        "day": "thu",
+        "start": "08:30",
+        "end": "14:00",
+        "capacity": "TO_CONFIRM"
+      },
+      "existingSchoolId": "TO_CONFIRM",
+      "candidateSchoolId": "metro-subang"
+    },
+    {
+      "id": "puchong",
+      "name": "Metro Driving Academy (Puchong)",
+      "address": "Lot 3579, Jalan Akademi, Pulau Meranti, 47120 Puchong, Selangor",
+      "area": "Puchong",
+      "ownCircuit": true,
+      "openingHours": {
+        "mon": [
+          "08:00",
+          "16:00"
+        ],
+        "tue": [
+          "08:00",
+          "16:00"
+        ],
+        "wed": [
+          "08:00",
+          "16:00"
+        ],
+        "thu": [
+          "08:00",
+          "16:00"
+        ],
+        "fri": [
+          "08:00",
+          "16:00"
+        ],
+        "sat": [
+          "08:00",
+          "16:00"
+        ],
+        "sun": [
+          "08:00",
+          "16:00"
+        ]
+      },
+      "publicHolidays": "TO_CONFIRM",
+      "kpp01": {
+        "days": [
+          "sat",
+          "sun"
+        ],
+        "start": "10:00",
+        "end": "16:00",
+        "hours": 6,
+        "seatLimit": "TO_CONFIRM"
+      },
+      "jpjPracticalTest": {
+        "pattern": "fortnightly",
+        "day": "fri",
+        "anchorDate": "TO_CONFIRM",
+        "capacity": "TO_CONFIRM"
+      },
+      "existingSchoolId": "TO_CONFIRM",
+      "candidateSchoolId": "metro-puchong"
+    }
+  ]
+}

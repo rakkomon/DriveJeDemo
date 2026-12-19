@@ -1,0 +1,14 @@
+import {render,screen,waitFor} from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import SettingsOverview from '../SettingsOverview';
+import {staffCopy} from '@/lib/portal/staffCopy';
+import {interpolate} from '@/lib/SiteLanguageContext';
+const mockApi=jest.fn();let mockRole='schoolAdmin',mockLanguage='en';
+jest.mock('@/lib/portal/StaffContext',()=>({useStaff:()=>({status:'signedIn',member:{schoolId:'alpha',role:mockRole},callApi:mockApi}),useStaffCopy:()=>({language:mockLanguage,t:(key,vars={})=>interpolate(staffCopy[mockLanguage][key]||staffCopy[mockLanguage].error,vars)})}));
+jest.mock('../MissingSetupAnswers',()=>()=>null);
+beforeEach(()=>{mockRole='schoolAdmin';mockLanguage='en';mockApi.mockReset();});
+test('setup shows saved progress and only functional review links',async()=>{mockApi.mockResolvedValue({complete:1,total:9,cards:[{id:'profile',status:'complete',missingCount:0},{id:'notifications',status:'not_started',missingCount:1}]});render(<SettingsOverview/>);expect(await screen.findByRole('progressbar')).toHaveAttribute('value','1');expect(screen.getAllByRole('link')).toHaveLength(1);expect(screen.getByRole('link',{name:'Review'})).toHaveAttribute('href','/portal/settings/profile');});
+test('staff and vehicle cards open the Settings sub-pages',async()=>{mockApi.mockResolvedValue({complete:0,total:9,cards:[{id:'staff',status:'needs_answer',missingCount:1},{id:'vehicles',status:'not_started',missingCount:1}]});render(<SettingsOverview/>);await screen.findByRole('progressbar');expect(screen.getAllByRole('link').map(l=>l.getAttribute('href'))).toEqual(['/portal/settings/staff','/portal/settings/vehicles']);});
+test('failed readiness never displays completed progress and offers a retry button',async()=>{mockApi.mockRejectedValueOnce(new Error('offline')).mockResolvedValueOnce({complete:2,total:9,cards:[]});render(<SettingsOverview/>);expect(await screen.findByRole('alert')).toHaveTextContent('Setup status unavailable');expect(screen.queryByRole('progressbar')).not.toBeInTheDocument();await userEvent.click(screen.getByRole('button',{name:'Try again'}));expect(await screen.findByRole('progressbar')).toHaveAttribute('value','2');});
+test('Bahasa Malaysia setup shows one language only',async()=>{mockLanguage='bm';mockApi.mockResolvedValue({complete:1,total:9,cards:[{id:'profile',status:'complete',missingCount:0}]});render(<SettingsOverview/>);expect(await screen.findByText('Profil sekolah')).toBeInTheDocument();expect(document.body.textContent).not.toMatch(/School profile|Complete|Refresh/);});
+test('instructors are refused and nothing is requested',()=>{mockRole='instructor';render(<SettingsOverview/>);expect(screen.getByRole('alert')).toHaveTextContent('Only a school administrator');expect(mockApi).not.toHaveBeenCalled();});

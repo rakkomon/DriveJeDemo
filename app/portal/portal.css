@@ -1,0 +1,46 @@
+.portal-shell {
+  font-family: var(--font-display);
+  font-variant-numeric: tabular-nums;
+}
+.portal-shell main { container-type: inline-size; }
+.portal-shell :is(button, a, select):not(:disabled) { cursor: pointer; }
+.portal-shell :focus-visible { outline: 3px solid var(--color-brand-blue); outline-offset: 3px; }
+.portal-shell .shadow-soft { box-shadow: none; }
+.portal-shell .uppercase { text-transform: none; letter-spacing: normal; font-size: .8rem; }
+.portal-shell .font-extrabold { font-weight: 650; }
+.portal-shell main :is(h1,h2) { text-wrap: balance; }
+.school-road { width: min(45%, 480px); position: absolute; right: 0; bottom: 0; }
+.learner-car { position: absolute; bottom: 6%; left: 25%; height: 41%; }
+@media (prefers-reduced-motion:no-preference) {
+  .learner-car { animation: arrive .85s cubic-bezier(.2,.7,.25,1); }
+  @keyframes arrive { from { transform: translateX(-45%); } }
+}
+.overview-stats { display: grid; grid-template-columns: 1.1fr 1fr 1fr 1.2fr 1.2fr; padding: 22px 0; }
+.overview-stats article { background: none; border: none; border-radius: 0; min-height: auto; padding: 0 1.45cqw; }
+.overview-stats article + article { border-left: 1px solid rgb(0 0 0 / 10%); }
+.overview-stats article p:first-child { font-size: 13px; color: black; }
+.overview-stats article p:nth-child(2) { font-size: clamp(21px,2.35cqw,32px); line-height: 1.3; overflow-wrap: anywhere; }
+.overview-stats article p:nth-child(3) { font-size: 12px; color: var(--color-brand-muted); }
+.daily-grid { display: grid; gap: 20px; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr); }
+@container (width < 950px) {
+  .overview-stats { grid-template-columns: repeat(6,1fr); row-gap: 22px; }
+  .overview-stats article { grid-column: span 2; padding-inline: 16px; }
+  .overview-stats article:nth-child(n+4) { grid-column: span 3; }
+  .overview-stats article:nth-child(4) { border-left: none; }
+}
+@container (width < 770px) {
+  .daily-grid { grid-template-columns: minmax(0,1fr); }
+  .school-road { width: 37%; }
+}
+@container (width < 590px) {
+  .school-road { width: 55%; }
+  .overview-stats { grid-template-columns: 1fr 1fr; }
+  .overview-stats article:nth-child(n) { grid-column: auto; border: none; padding-inline: 12px; }
+  .overview-stats article:first-child { grid-column: 1/-1; }
+  .overview-stats article:nth-child(odd):not(:first-child) { border-left: 1px solid rgb(0 0 0 / 10%); }
+  .overview-stats article p:nth-child(2) { font-size: clamp(16px,5cqw,22px); }
+}
+@container (width < 620px) {
+  .portal-shell header:has(.school-road) { padding-bottom: 105px; }
+  .school-road { max-width: 290px; }
+}

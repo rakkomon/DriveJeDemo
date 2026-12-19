@@ -1,0 +1,49 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/.next-*/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+
+# env files
+.env*.local
+
+# vercel
+.vercel
+
+# testing
+/coverage
+
+# graphify (generated knowledge-graph output)
+/graphify-out
+
+# Firebase Admin service-account keys: never commit
+.secrets/
+*-firebase-adminsdk-*.json
+**/*service-account*.json
+*.pem
+*.key
+.env.*
+!.env.local.example
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+.emulator-data/
+
+/tmp/runtime/
+# Local credentials and Firebase-generated files
+.env
+!.env.staging.example
+**/*service*account*.json
+**/*credentials*.json
+*.p12
+*.pfx
+*.log
+.firebase/

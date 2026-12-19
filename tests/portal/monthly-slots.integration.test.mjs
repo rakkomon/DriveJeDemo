@@ -1,0 +1,53 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {randomUUID} from 'node:crypto';
+import {initializeApp, deleteApp} from 'firebase-admin/app';
+import {getFirestore} from 'firebase-admin/firestore';
+import {listMonths, updateMonth} from '../../lib/server/commands/monthSlots.js';
+import {bookableMonths, holdExpiresAt} from '../../lib/app/monthlySlots.js';
+
+test('monthly allocation, hold expiry and competing transfers', async t => {
+  const projectId = process.env.FIREBASE_PROJECT_ID;
+  assert.match(projectId, /^demo-/);
+  assert.equal(process.env.FIRESTORE_EMULATOR_HOST, '127.0.0.1:8080');
+  const app = initializeApp({projectId}, randomUUID());
+  t.after(() => deleteApp(app));
+  const db = getFirestore(app);
+  const schoolId = randomUUID(), uid = randomUUID();
+  const actor = {uid, schoolId, role:'schoolAdmin', authVersion:1};
+  const now = new Date('2026-12-15T06:00:00Z');
+  const [month, destination, closed] = bookableMonths(now);
+  const ids = [randomUUID(), randomUUID()];
+  const batch = db.batch();
+  batch.set(db.doc('schools/'+schoolId), {portal:{status:'active'}});
+  batch.set(db.doc('portalMemberships/'+uid), {...actor, active:true});
+  batch.set(db.doc('schools/'+schoolId+'/staff/'+uid), {...actor, active:true});
+  const places = {waiting:{status:'held', holdExpiresAt:holdExpiresAt(now)}};
+  for (const id of ids) {
+    places[id] = {status:'secured'};
+    batch.set(db.doc('enrolments/'+id), {schoolId, month, slotStatus:'secured', licenceClass:'DA', learner:{fullName:id}});
+  }
+  batch.set(db.doc('schools/'+schoolId+'/months/'+month), {month, places, slots:4});
+  await batch.commit();
+  const read = date => listMonths({db, actor, now:date});
+  const save = payload => updateMonth({db, actor, clock:()=>now, payload:{month, revision:0, ...payload}});
+  assert.equal((await read(now)).months[0].remaining, 1);
+  assert.equal((await read(holdExpiresAt(now))).months[0].remaining, 2);
+  await assert.rejects(save({action:'allocate', slots:2}), {code:'slotsBelowBooked'});
+  await assert.rejects(save({action:'allocate', slots:5}), {code:'slotConfirm'});
+  await assert.rejects(save({action:'allocate', month:'2027-06', slots:5, confirmed:true}), {code:'slotConflict'});
+  await save({action:'allocate', month:destination, slots:1, confirmed:true});
+  await assert.rejects(save({action:'allocate', month:destination, slots:2, confirmed:true}), {code:'slotConflict'});
+  const move = {action:'move', destination, id:ids[0]};
+  await assert.rejects(save(move), {code:'slotConsent'});
+  await assert.rejects(save({...move, confirmed:true, destination:closed}), {code:'slotFull'});
+  await assert.rejects(save({...move, confirmed:true, id:'waiting'}), {code:'slotConflict'});
+  const results = await Promise.allSettled(ids.map(id => save({...move, id, confirmed:true})));
+  assert.equal(results.filter(r=>r.status==='fulfilled').length, 1);
+  const result = await listMonths({db,actor,now,selected:destination});
+  assert.equal(result.months[0].taken, 2);
+  assert.equal(result.months[1].remaining, 0);
+  assert.equal(result.bookings.length, 1);
+  assert.equal(result.bookings[0].id, ids[results.findIndex(r=>r.status==='fulfilled')]);
+  await assert.rejects(save({...move, id:ids.find(id=>id!==result.bookings[0].id), confirmed:true, revision:1}), {code:'slotFull'});
+});

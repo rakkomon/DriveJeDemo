@@ -1,0 +1,1164 @@
+{
+  "section": "A",
+  "title": {
+    "bm": "Tanda, Lampu Isyarat & Garisan Jalan",
+    "en": "Signs, Signals & Road Markings"
+  },
+  "version": "v1-draft-2026-09-25",
+  "questions": [
+    {
+      "id": "A01",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/road-signs/rp4.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Jalan sehala di hadapan",
+          "en": "One-way road ahead"
+        },
+        {
+          "id": "b",
+          "bm": "Kenderaan dilarang masuk",
+          "en": "No entry for vehicles"
+        },
+        {
+          "id": "c",
+          "bm": "Jalan mati di hadapan",
+          "en": "Dead end ahead"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Bulatan merah bermaksud larangan. Tanda ini melarang semua kenderaan masuk dari arah tanda; ia bukan tanda maklumat jalan sehala.",
+        "en": "A red circle means a prohibition. This sign bans vehicles from entering from the signed direction; it is not a one-way information sign."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp4 — confirm reuse rights",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A02",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "meaning_to_image",
+      "image": null,
+      "prompt": {
+        "bm": "Pilih tanda DILARANG BERHENTI.",
+        "en": "Choose the NO STOPPING sign."
+      },
+      "options": [
+        {
+          "id": "a",
+          "image": "/learning/road-signs/rp11.png",
+          "bm": "Dilarang berhenti",
+          "en": "No stopping"
+        },
+        {
+          "id": "b",
+          "image": "/learning/road-signs/rp10.png",
+          "bm": "Dilarang meletak kenderaan",
+          "en": "No parking"
+        },
+        {
+          "id": "c",
+          "image": "/learning/road-signs/rp4.png",
+          "bm": "Kenderaan dilarang masuk",
+          "en": "No entry"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Tanda dilarang berhenti mempunyai palang bersilang (X). Tanda satu palang ialah dilarang meletak kenderaan — dua larangan yang berbeza.",
+        "en": "The no-stopping sign has a crossed bar (X). The single bar is no parking — two different restrictions."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing images rp11, rp10, rp4. Learner sees images only; bracket text is for reviewers",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A03",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/road-signs/rp10.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Dilarang berhenti pada bila-bila masa",
+          "en": "No stopping at any time"
+        },
+        {
+          "id": "b",
+          "bm": "Tempat letak kenderaan berbayar",
+          "en": "Paid parking area"
+        },
+        {
+          "id": "c",
+          "bm": "Dilarang meletak kenderaan",
+          "en": "No parking"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Satu palang merah bermaksud dilarang meletak kenderaan. Palang bersilang (X) pula bermaksud dilarang berhenti.",
+        "en": "A single red bar means no parking. A crossed bar (X) means no stopping."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp10",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A04",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/road-signs/rp5.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Jumlah berat lori anda ialah 10 tan. Anda melihat tanda ini di pintu masuk jalan. Apakah tindakan anda?",
+        "en": "Your lorry's total weight is 10 tonnes. You see this sign at the entrance to a road. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Masuk perlahan-lahan kerana lebihnya sedikit",
+          "en": "Enter slowly because it is only slightly over"
+        },
+        {
+          "id": "b",
+          "bm": "Masuk jika lori tidak membawa muatan penuh",
+          "en": "Enter if the lorry is not fully loaded"
+        },
+        {
+          "id": "c",
+          "bm": "Gunakan laluan lain yang dibenarkan",
+          "en": "Use another permitted route"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Had pada tanda ialah 8 tan jumlah berat. Kenderaan yang melebihi had tidak boleh masuk walaupun dipandu perlahan.",
+        "en": "The sign limits total weight to 8 tonnes. A vehicle over the limit must not enter, however slowly it is driven."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8 (had berat)",
+        "origin": "New",
+        "verify": "Existing image rp5",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A05",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/road-signs/rp6a.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Ketinggian kenderaan anda ialah 3.8 meter. Apakah tindakan anda apabila melihat tanda ini?",
+        "en": "Your vehicle is 3.8 metres tall. What do you do when you see this sign?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Masuk kerana had itu hanya panduan",
+          "en": "Enter because the limit is only a guide"
+        },
+        {
+          "id": "b",
+          "bm": "Jangan masuk dan cari laluan lain",
+          "en": "Do not enter; find another route"
+        },
+        {
+          "id": "c",
+          "bm": "Masuk di lorong tengah supaya lebih selamat",
+          "en": "Enter using the centre of the road to be safe"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Tanda ini melarang kenderaan yang lebih tinggi daripada 3.5 meter. Melanggar had boleh menyebabkan kenderaan terlanggar struktur di atas jalan.",
+        "en": "This sign bans vehicles taller than 3.5 metres. Ignoring it can mean striking a structure above the road."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8 (had ketinggian)",
+        "origin": "New",
+        "verify": "Existing image rp6a",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A06",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "meaning_to_image",
+      "image": null,
+      "prompt": {
+        "bm": "Pilih tanda HAD KELEBARAN kenderaan.",
+        "en": "Choose the vehicle WIDTH LIMIT sign."
+      },
+      "options": [
+        {
+          "id": "a",
+          "image": "/learning/road-signs/rp6b.png",
+          "bm": "Had kelebaran 2.5 m",
+          "en": "2.5 m width limit"
+        },
+        {
+          "id": "b",
+          "image": "/learning/road-signs/rp6a.png",
+          "bm": "Had ketinggian 3.5 m",
+          "en": "3.5 m height limit"
+        },
+        {
+          "id": "c",
+          "image": "/learning/road-signs/rp5.png",
+          "bm": "Had berat 8 tan",
+          "en": "8-tonne weight limit"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Kedudukan penanda menunjukkan ukuran: penanda di kiri dan kanan angka untuk lebar, di atas dan bawah untuk tinggi. Tanda berat menunjukkan unit tan.",
+        "en": "The pointers show the dimension: left and right of the number for width, above and below for height. The weight sign shows tonnes."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4",
+        "origin": "New",
+        "verify": "Existing images rp6b, rp6a, rp5",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A07",
+      "section": "A",
+      "topic": "A.speed",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/road-signs/rp7.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah yang dikehendaki oleh tanda ini?",
+        "en": "What does this sign require?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Jangan melebihi 50 km/j",
+          "en": "Do not exceed 50 km/h"
+        },
+        {
+          "id": "b",
+          "bm": "Kelajuan minimum ialah 50 km/j",
+          "en": "Minimum speed is 50 km/h"
+        },
+        {
+          "id": "c",
+          "bm": "Kelajuan 50 km/j disyorkan sahaja",
+          "en": "50 km/h is only recommended"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Nombor dalam bulatan merah ialah had laju maksimum yang wajib dipatuhi, bukan kelajuan minimum atau cadangan.",
+        "en": "A number in a red circle is a compulsory maximum speed, not a minimum or advisory speed."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp7",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A08",
+      "section": "A",
+      "topic": "A.speed",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/road-signs/rp9.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tiada had laju selepas tanda ini",
+          "en": "There is no speed limit after this sign"
+        },
+        {
+          "id": "b",
+          "bm": "Kawasan dilarang memotong tamat",
+          "en": "The no-overtaking area ends"
+        },
+        {
+          "id": "c",
+          "bm": "Zon had laju terdahulu tamat",
+          "en": "The previous speed-limit zone ends"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Tanda ini menamatkan had laju khas. Selepas itu, patuhi had laju yang terpakai bagi jalan tersebut — sentiasa ada had laju.",
+        "en": "This sign ends a special speed limit. After it, follow the limit that applies to that road — there is always a limit."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp9",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A09",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/road-signs/rp2b.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Destinasi anda di sebelah kanan. Anda melihat tanda ini di simpang. Apakah tindakan anda?",
+        "en": "Your destination is to the right. You see this sign at the junction. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Belok kanan jika tiada kenderaan dari hadapan",
+          "en": "Turn right if there is no oncoming traffic"
+        },
+        {
+          "id": "b",
+          "bm": "Teruskan dan gunakan laluan lain yang dibenarkan",
+          "en": "Continue and use another permitted route"
+        },
+        {
+          "id": "c",
+          "bm": "Buat pusingan balik di simpang itu",
+          "en": "Make a U-turn at the junction"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Larangan membelok ke kanan terpakai walaupun jalan lengang. Pusingan balik juga bukan cara untuk mengelak larangan itu.",
+        "en": "The no-right-turn ban applies even when the road is empty. A U-turn is not a way around it either."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp2b",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A10",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "meaning_to_image",
+      "image": null,
+      "prompt": {
+        "bm": "Pilih tanda DILARANG BERPUSING BALIK.",
+        "en": "Choose the NO U-TURN sign."
+      },
+      "options": [
+        {
+          "id": "a",
+          "image": "/learning/road-signs/rp2b.png",
+          "bm": "Dilarang membelok ke kanan",
+          "en": "No right turn"
+        },
+        {
+          "id": "b",
+          "image": "/learning/road-signs/rp3.png",
+          "bm": "Dilarang berpusing balik",
+          "en": "No U-turn"
+        },
+        {
+          "id": "c",
+          "image": "/learning/road-signs/rp2a.png",
+          "bm": "Dilarang membelok ke kiri",
+          "en": "No left turn"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Anak panah berbentuk U yang dipalang bermaksud dilarang berpusing balik. Anak panah membelok yang dipalang hanya melarang belokan.",
+        "en": "A crossed U-shaped arrow means no U-turn. A crossed turning arrow bans only the turn."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4",
+        "origin": "New",
+        "verify": "Existing images rp3, rp2b, rp2a",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A11",
+      "section": "A",
+      "topic": "A.prohibitory",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/road-signs/rp12.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Dilarang membunyikan hon",
+          "en": "No horn"
+        },
+        {
+          "id": "b",
+          "bm": "Bunyikan hon sebelum selekoh",
+          "en": "Sound your horn before the bend"
+        },
+        {
+          "id": "c",
+          "bm": "Kawasan bising di hadapan",
+          "en": "Noisy area ahead"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Hon yang dipalang dalam bulatan merah ialah larangan membunyikan hon, lazimnya di kawasan seperti hospital.",
+        "en": "A crossed horn in a red circle bans sounding the horn, typically near places such as hospitals."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp12",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A12",
+      "section": "A",
+      "topic": "A.mandatory",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/road-signs/rm1ii.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Dilarang membelok ke kiri",
+          "en": "No left turn"
+        },
+        {
+          "id": "b",
+          "bm": "Boleh membelok ke kiri jika mahu",
+          "en": "You may turn left if you wish"
+        },
+        {
+          "id": "c",
+          "bm": "Mesti membelok ke kiri",
+          "en": "You must turn left"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Bulatan biru ialah arahan wajib. Anak panah ke kiri bermaksud anda mesti membelok ke kiri — ia bukan pilihan dan bukan larangan.",
+        "en": "A blue circle is a compulsory instruction. A left arrow means you must turn left — it is neither optional nor a ban."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4 (RM 1(ii))",
+        "origin": "New",
+        "verify": "Existing image rm1ii",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A13",
+      "section": "A",
+      "topic": "A.priority",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/road-signs/rp1.png",
+        "required": true
+      },
+      "prompt": {
+        "bm": "Anda menghampiri simpang dengan tanda ini. Jalan kelihatan kosong. Apakah tindakan anda?",
+        "en": "You approach a junction with this sign. The road looks empty. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Perlahankan kenderaan dan teruskan tanpa berhenti",
+          "en": "Slow down and continue without stopping"
+        },
+        {
+          "id": "b",
+          "bm": "Bunyikan hon dan terus melintas",
+          "en": "Sound your horn and cross straight away"
+        },
+        {
+          "id": "c",
+          "bm": "Berhenti sepenuhnya di garisan, kemudian teruskan apabila selamat",
+          "en": "Stop completely at the line, then proceed when safe"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Tanda BERHENTI mewajibkan kenderaan berhenti sepenuhnya walaupun jalan kosong. Memperlahankan sahaja tidak mencukupi.",
+        "en": "A STOP sign requires a complete stop even when the road is empty. Slowing down alone is not enough."
+      },
+      "internal": {
+        "source": "ATJ 2A/85 App. 4; KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "Existing image rp1",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A14",
+      "section": "A",
+      "topic": "A.priority",
+      "vehicle": "all",
+      "format": "meaning_to_image",
+      "image": null,
+      "prompt": {
+        "bm": "Pilih tanda BERI LALUAN.",
+        "en": "Choose the GIVE WAY sign."
+      },
+      "options": [
+        {
+          "id": "a",
+          "image": "/learning/road-signs/rp1.png",
+          "bm": "Segi lapan BERHENTI",
+          "en": "Octagonal STOP"
+        },
+        {
+          "id": "b",
+          "image": {
+            "src": "/learning/practice/give-way.png",
+            "required": true,
+            "alt": {
+              "bm": "Segi tiga terbalik berbingkai merah",
+              "en": "Inverted triangle with a red border"
+            }
+          },
+          "imageNeeded": "Inverted triangle GIVE WAY",
+          "bm": "Segi tiga terbalik BERI LALUAN",
+          "en": "Inverted triangle GIVE WAY"
+        },
+        {
+          "id": "c",
+          "image": {
+            "src": "/learning/practice/junction.png",
+            "required": true,
+            "alt": {
+              "bm": "Berlian kuning dengan simbol tambah hitam",
+              "en": "Yellow diamond with a black cross"
+            }
+          },
+          "imageNeeded": "Yellow diamond junction ahead",
+          "bm": "Berlian kuning simpang di hadapan",
+          "en": "Yellow diamond junction ahead"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Tanda beri laluan membenarkan anda terus tanpa berhenti jika jalan utama kosong. Tanda BERHENTI pula mewajibkan berhenti sepenuhnya.",
+        "en": "Give way lets you continue without stopping if the main road is clear. STOP always requires a full stop."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "NEED 2 images: give-way sign, junction-ahead warning sign",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A15",
+      "section": "A",
+      "topic": "A.warning",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/slippery.png",
+        "required": true,
+        "alt": {
+          "bm": "Berlian kuning dengan kereta dan dua jejak beralun",
+          "en": "Yellow diamond showing a car and two wavy tracks"
+        }
+      },
+      "prompt": {
+        "bm": "Apakah tindakan yang sesuai apabila melihat tanda ini?",
+        "en": "What should you do when you see this sign?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Perlahankan kenderaan dan elakkan membrek secara mengejut",
+          "en": "Slow down and avoid braking suddenly"
+        },
+        {
+          "id": "b",
+          "bm": "Tukar ke lorong kanan dan kekalkan kelajuan",
+          "en": "Move to the right lane and keep your speed"
+        },
+        {
+          "id": "c",
+          "bm": "Nyalakan lampu hazard dan teruskan",
+          "en": "Switch on hazard lights and carry on"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Jalan licin mengurangkan cengkaman tayar. Kurangkan kelajuan lebih awal dan elakkan tindakan mengejut pada brek atau stereng.",
+        "en": "A slippery road reduces tyre grip. Slow down early and avoid sudden braking or steering."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (isyarat amaran)",
+        "origin": "New",
+        "verify": "NEED image; verify sign design and textbook action list",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A16",
+      "section": "A",
+      "topic": "A.warning",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/right-bend.png",
+        "required": true,
+        "alt": {
+          "bm": "Berlian kuning dengan anak panah melengkung ke kanan",
+          "en": "Yellow diamond with an arrow bending right"
+        }
+      },
+      "prompt": {
+        "bm": "Apakah tindakan yang paling sesuai apabila melihat tanda ini?",
+        "en": "What is the most suitable action when you see this sign?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Perlahankan sebelum selekoh dan kekal di lorong sendiri",
+          "en": "Slow down before the bend and keep to your lane"
+        },
+        {
+          "id": "b",
+          "bm": "Memotong sebelum sampai ke selekoh",
+          "en": "Overtake before you reach the bend"
+        },
+        {
+          "id": "c",
+          "bm": "Masuk selekoh dengan laju dan membrek di tengah selekoh",
+          "en": "Enter the bend fast and brake in the middle of it"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Kurangkan kelajuan sebelum selekoh, bukan di dalamnya. Pandangan terhad di selekoh menjadikan memotong berbahaya.",
+        "en": "Reduce speed before the bend, not in it. Limited view at a bend makes overtaking dangerous."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8; Bab 3 §4.2",
+        "origin": "New",
+        "verify": "NEED image; verify design",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A17",
+      "section": "A",
+      "topic": "A.warning",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/pedestrian.png",
+        "required": true,
+        "alt": {
+          "bm": "Berlian kuning dengan orang berjalan merentasi garisan putus-putus",
+          "en": "Yellow diamond showing a person walking across dashed lines"
+        }
+      },
+      "prompt": {
+        "bm": "Apakah tindakan anda apabila melihat tanda ini?",
+        "en": "What do you do when you see this sign?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Bunyikan hon supaya pejalan kaki menunggu",
+          "en": "Sound the horn so pedestrians wait"
+        },
+        {
+          "id": "b",
+          "bm": "Teruskan kerana pejalan kaki perlu memberi laluan",
+          "en": "Continue because pedestrians must give way"
+        },
+        {
+          "id": "c",
+          "bm": "Perlahan dan bersedia untuk berhenti bagi pejalan kaki",
+          "en": "Slow down and be ready to stop for pedestrians"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Tanda ini memberi amaran awal tentang lintasan pejalan kaki. Pemandu perlu bersedia memberi laluan; hon tidak memberi keutamaan.",
+        "en": "This sign warns of a pedestrian crossing ahead. Drivers must be ready to give way; the horn gives no priority."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8; Bab 4 §6",
+        "origin": "New",
+        "verify": "NEED image; verify design",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A18",
+      "section": "A",
+      "topic": "A.warning",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/practice/narrows.png",
+        "required": true,
+        "alt": {
+          "bm": "Berlian kuning dengan dua garisan yang semakin rapat ke atas",
+          "en": "Yellow diamond with two lines narrowing towards the top"
+        }
+      },
+      "prompt": {
+        "bm": "Apakah maksud tanda ini?",
+        "en": "What does this sign mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Jambatan di hadapan",
+          "en": "Bridge ahead"
+        },
+        {
+          "id": "b",
+          "bm": "Jalan menyempit di hadapan",
+          "en": "Road narrows ahead"
+        },
+        {
+          "id": "c",
+          "bm": "Jalan berkembar bermula",
+          "en": "Dual carriageway begins"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Garisan yang semakin rapat menunjukkan lebar jalan berkurang. Perlahankan kenderaan dan beri ruang kepada kenderaan dari hadapan.",
+        "en": "Lines that come closer together show the road getting narrower. Slow down and allow room for oncoming vehicles."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8",
+        "origin": "New",
+        "verify": "NEED image; verify design",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A19",
+      "section": "A",
+      "topic": "A.temporary",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/roadworks.svg",
+        "required": true,
+        "alt": {
+          "bm": "Berlian jingga dengan figura menggunakan penyodok",
+          "en": "Orange diamond with a figure using a shovel"
+        }
+      },
+      "prompt": {
+        "bm": "Anda melihat tanda sementara berwarna jingga ini. Apakah tindakan anda?",
+        "en": "You see this orange temporary sign. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Kekalkan kelajuan kerana tanda sementara tidak wajib",
+          "en": "Keep your speed because temporary signs are not compulsory"
+        },
+        {
+          "id": "b",
+          "bm": "Perlahan dan ikut arahan pekerja atau tanda di tapak kerja",
+          "en": "Slow down and follow the workers' or site signs' instructions"
+        },
+        {
+          "id": "c",
+          "bm": "Memotong kenderaan lain sebelum lorong ditutup",
+          "en": "Overtake other vehicles before the lane closes"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Tanda sementara mesti dipatuhi seperti tanda tetap. Kawasan kerja jalan mempunyai pekerja dan halangan yang tidak dijangka.",
+        "en": "Temporary signs must be obeyed like permanent ones. Roadworks have workers and unexpected obstacles."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (isyarat sementara)",
+        "origin": "New",
+        "verify": "NEED image; verify design",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A20",
+      "section": "A",
+      "topic": "A.lights",
+      "vehicle": "all",
+      "format": "rule_to_action",
+      "image": {
+        "src": null,
+        "required": false,
+        "spec": "signal head with amber lit"
+      },
+      "prompt": {
+        "bm": "Lampu isyarat bertukar jingga. Anda belum sampai ke garisan berhenti dan masih boleh berhenti dengan selamat. Apakah tindakan anda?",
+        "en": "The traffic light turns amber. You have not reached the stop line and can still stop safely. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Berhenti sebelum garisan berhenti",
+          "en": "Stop before the stop line"
+        },
+        {
+          "id": "b",
+          "bm": "Pecut untuk melepasi simpang sebelum merah",
+          "en": "Speed up to clear the junction before red"
+        },
+        {
+          "id": "c",
+          "bm": "Teruskan perlahan-lahan melalui simpang",
+          "en": "Continue slowly through the junction"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Jingga bermaksud berhenti kecuali anda sudah melepasi garisan. Memecut untuk mengejar lampu boleh menyebabkan kemalangan.",
+        "en": "Amber means stop unless you have already passed the line. Speeding up to beat the light can cause a crash."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (lampu isyarat: JINGGA)",
+        "origin": "New",
+        "verify": "Textbook term is 'jingga', EN 'amber'",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A21",
+      "section": "A",
+      "topic": "A.lights",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/red-left-arrow.svg",
+        "required": true,
+        "alt": {
+          "bm": "Lampu bulat merah menyala bersama anak panah hijau ke kiri; lampu bulat lain padam",
+          "en": "Red circular light and green left arrow illuminated; other circular lights unlit"
+        }
+      },
+      "prompt": {
+        "bm": "Anda hendak jalan terus. Lampu isyarat seperti dalam gambar. Apakah tindakan anda?",
+        "en": "You want to go straight ahead. The lights are as shown. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Teruskan kerana ada lampu hijau",
+          "en": "Proceed because a green light is showing"
+        },
+        {
+          "id": "b",
+          "bm": "Belok kiri dahulu, kemudian berpusing balik",
+          "en": "Turn left first, then make a U-turn"
+        },
+        {
+          "id": "c",
+          "bm": "Berhenti di belakang garisan berhenti",
+          "en": "Stop behind the stop line"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Anak panah hijau membenarkan pergerakan ke arah anak panah sahaja. Kenderaan ke arah lain mesti kekal di belakang garisan berhenti.",
+        "en": "A green arrow allows movement only in its direction. Traffic going elsewhere must stay behind the stop line."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (anak panah hijau)",
+        "origin": "New",
+        "verify": "NEED image; verify arrow direction and signal layout",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A22",
+      "section": "A",
+      "topic": "A.lights",
+      "vehicle": "all",
+      "format": "rule_to_action",
+      "image": {
+        "src": null,
+        "required": false,
+        "spec": "signal head with red lit"
+      },
+      "prompt": {
+        "bm": "Anda berhenti di lampu merah di simpang. Menurut buku KPP, apakah yang perlu dilakukan?",
+        "en": "You are stopped at a red light at a junction. According to the KPP book, what should you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Berhenti di atas garisan supaya boleh bergerak lebih cepat",
+          "en": "Stop on the line so you can move off faster"
+        },
+        {
+          "id": "b",
+          "bm": "Kekalkan gear dan tekan pedal minyak sedikit",
+          "en": "Stay in gear and keep light pressure on the accelerator"
+        },
+        {
+          "id": "c",
+          "bm": "Berhenti di belakang garisan, tarik brek tangan dan bebaskan gear",
+          "en": "Stop behind the line, apply the handbrake and put the gear in neutral"
+        }
+      ],
+      "correctOptionId": "c",
+      "explanation": {
+        "bm": "Buku KPP menerangkan bahawa pada lampu merah, kenderaan berhenti di belakang garisan dengan brek tangan ditarik dan gear dibebaskan.",
+        "en": "The KPP book says that at a red light the vehicle stops behind the line with the handbrake on and the gear in neutral."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (lampu isyarat: MERAH)",
+        "origin": "New",
+        "verify": "Car-specific wording; motorcycle equivalent may differ",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A23",
+      "section": "A",
+      "topic": "A.markings",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/practice/double-white.svg",
+        "required": true,
+        "alt": {
+          "bm": "Dua garisan putih berterusan di tengah jalan yang memisahkan arah bertentangan",
+          "en": "Two continuous white centre lines separating opposing traffic"
+        }
+      },
+      "prompt": {
+        "bm": "Garisan ini berada di tengah jalan. Apakah maksudnya?",
+        "en": "These lines are in the centre of the road. What do they mean?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Boleh memotong jika jalan di hadapan lengang",
+          "en": "You may overtake if the road ahead is clear"
+        },
+        {
+          "id": "b",
+          "bm": "Dilarang memotong atau melintasi garisan",
+          "en": "Do not overtake or cross the lines"
+        },
+        {
+          "id": "c",
+          "bm": "Lorong tengah khas untuk motosikal",
+          "en": "The centre is a motorcycle-only lane"
+        }
+      ],
+      "correctOptionId": "b",
+      "explanation": {
+        "bm": "Garisan berterusan di tengah jalan melarang melintas. Andaian 'jalan nampak lengang' ialah punca biasa perlanggaran di selekoh.",
+        "en": "Continuous centre lines forbid crossing. Assuming 'the road looks clear' is a common cause of head-on crashes on bends."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (tanda jalan)",
+        "origin": "New",
+        "verify": "VERIFY in printed book — extract pages damaged; NEED image",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A24",
+      "section": "A",
+      "topic": "A.markings",
+      "vehicle": "all",
+      "format": "image_to_action",
+      "image": {
+        "src": "/learning/practice/yellow-box.svg",
+        "required": true,
+        "alt": {
+          "bm": "Kotak kuning berpalang silang di tengah persimpangan",
+          "en": "Yellow cross-hatched box in the centre of a junction"
+        }
+      },
+      "prompt": {
+        "bm": "Anda menghampiri petak kuning bersilang di simpang. Laluan keluar anda sesak. Apakah tindakan anda?",
+        "en": "You approach a yellow criss-cross box at a junction. Your exit is blocked. What do you do?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tunggu di luar petak sehingga laluan keluar kosong",
+          "en": "Wait outside the box until your exit is clear"
+        },
+        {
+          "id": "b",
+          "bm": "Masuk ke dalam petak dan tunggu di situ",
+          "en": "Enter the box and wait there"
+        },
+        {
+          "id": "c",
+          "bm": "Masuk jika lampu isyarat masih hijau",
+          "en": "Enter if the light is still green"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Petak kuning mesti dibiarkan kosong supaya simpang tidak tersekat. Lampu hijau tidak membenarkan anda berhenti di dalam petak.",
+        "en": "A yellow box must be kept clear so the junction does not lock up. A green light does not allow you to stop inside it."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §8 (tanda jalan) — to confirm",
+        "origin": "New",
+        "verify": "VERIFY yellow box is in the KPP Gabungan book; NEED image",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    },
+    {
+      "id": "A25",
+      "section": "A",
+      "topic": "A.categories",
+      "vehicle": "all",
+      "format": "image_to_meaning",
+      "image": {
+        "src": "/learning/practice/warning.png",
+        "required": true,
+        "alt": {
+          "bm": "Berlian kuning dengan tanda seru hitam",
+          "en": "Yellow diamond with a black exclamation mark"
+        }
+      },
+      "prompt": {
+        "bm": "Tanda berbentuk berlian kuning seperti ini tergolong dalam jenis tanda apa?",
+        "en": "What type of sign is a yellow diamond like this?"
+      },
+      "options": [
+        {
+          "id": "a",
+          "bm": "Tanda amaran bahaya di hadapan",
+          "en": "A warning of danger ahead"
+        },
+        {
+          "id": "b",
+          "bm": "Tanda arahan wajib",
+          "en": "A compulsory instruction"
+        },
+        {
+          "id": "c",
+          "bm": "Tanda maklumat kemudahan",
+          "en": "Information about facilities"
+        }
+      ],
+      "correctOptionId": "a",
+      "explanation": {
+        "bm": "Berlian kuning memberi amaran awal tentang bahaya. Arahan wajib berbentuk bulatan biru; maklumat biasanya segi empat.",
+        "en": "A yellow diamond warns of danger ahead. Compulsory instructions are blue circles; information signs are usually rectangles."
+      },
+      "internal": {
+        "source": "KPP Bab 1 §7–§8 (jenis isyarat)",
+        "origin": "New",
+        "verify": "NEED image; verify colour/shape conventions in textbook",
+        "reviewStatus": "draft",
+        "reviewedAt": null
+      }
+    }
+  ]
+}
