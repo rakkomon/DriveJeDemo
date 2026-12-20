@@ -1,26 +1,43 @@
+@font-face {
+  font-family: "DriveJe Inter";
+  src: url("/assets/fonts/inter.ttf") format("truetype");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "DriveJe Jakarta";
+  src: url("/assets/fonts/jakarta.ttf") format("truetype");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
 :root {
-  --amber: #F5C518;
-  --amber-active: #FFC93C;
-  --amber-tint: #FDF6E3;
+  --amber: #FFDE59;
+  --amber-active: #FFE373;
+  --amber-tint: #FFF8DD;
   --green: #16A34A;
   --green-tint: #E8F8EF;
-  --ink: #111214;
-  --secondary: #6B7280;
-  --tertiary: #9CA3AF;
+  --ink: #000000;
+  --secondary: #545454;
+  --tertiary: #737373;
   --surface: #FFFFFF;
-  --bg: #F7F7F8;
-  --border: #EDEDEF;
-  --danger: #DC2626;
-  --danger-tint: #FEF2F2;
-  --radius-card: 16px;
-  --radius-image: 12px;
+  --bg: #FAF9F4;
+  --border: rgba(0, 0, 0, .08);
+  --danger: #A33A24;
+  --danger-tint: #FFF0EB;
+  --focus: #3B82F6;
+  --radius-card: 20px;
+  --radius-image: 20px;
   --radius-pill: 999px;
-  --radius-rail: 14px;
-  --shadow-card: 0 1px 3px rgba(17, 18, 20, .06);
-  --font-system: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --type-page-title: 700 22px/1.3 var(--font-system);
-  --type-card-name: 700 17px/1.35 var(--font-system);
-  --type-body: 400 15px/1.5 var(--font-system);
-  --type-meta: 400 13px/1.45 var(--font-system);
-  --type-label: 500 11px/1.4 var(--font-system);
+  --radius-rail: 16px;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, .04), 0 10px 28px -10px rgba(0, 0, 0, .14);
+  --shadow-lift: 0 2px 6px rgba(0, 0, 0, .06), 0 24px 48px -16px rgba(0, 0, 0, .22);
+  --font-system: "DriveJe Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "DriveJe Jakarta", "DriveJe Inter", system-ui, sans-serif;
+  --type-page-title: 700 28px/1.2 var(--font-display);
+  --type-card-name: 650 18px/1.3 var(--font-display);
+  --type-body: 400 15px/1.6 var(--font-system);
+  --type-meta: 400 13px/1.5 var(--font-system);
+  --type-label: 550 11px/1.45 var(--font-system);
 }

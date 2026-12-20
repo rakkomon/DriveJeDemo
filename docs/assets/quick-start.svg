@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 150" role="img" aria-label="Install, configure, seed, and start">
+  <rect width="1100" height="150" rx="24" fill="#111214"/>
+  <g font-family="system-ui,-apple-system,Segoe UI,sans-serif" text-anchor="middle">
+    <g fill="#F5C518" font-size="18" font-weight="800">
+      <text x="150" y="48">1 · INSTALL</text><text x="410" y="48">2 · CONFIGURE</text><text x="690" y="48">3 · SEED</text><text x="950" y="48">4 · START</text>
+    </g>
+    <g fill="#FFF" font-size="15">
+      <text x="150" y="82">Node + pnpm + PostgreSQL</text><text x="410" y="82">Database + .env</text><text x="690" y="82">Migrate + synthetic data</text><text x="950" y="82">127.0.0.1:3000</text>
+    </g>
+    <g fill="#6B7280" font-size="26"><text x="278" y="88">→</text><text x="550" y="88">→</text><text x="820" y="88">→</text></g>
+    <text x="550" y="124" fill="#9CA3AF" font-size="13">Everything runs on your own computer</text>
+  </g>
+</svg>

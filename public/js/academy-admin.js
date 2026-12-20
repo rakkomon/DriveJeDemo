@@ -44,7 +44,7 @@ function renderLogin(message = '') {
   root.innerHTML = `
     <main class="admin-login-page">
       <section class="admin-login-card" aria-labelledby="login-title">
-        <span class="admin-brand-mark">${getIcon('car')}</span>
+        <span class="admin-brand-mark"><img src="/assets/brand/logo-horizontal.png" alt="DriveJe!"></span>
         <h1 id="login-title">Academy login</h1>
         <p>Sign in with a seeded synthetic academy credential.</p>
         <form id="academy-login-form" autocomplete="off">
@@ -87,7 +87,7 @@ function renderShell() {
   root.innerHTML = `
     <div class="admin-layout">
       <aside class="admin-sidebar">
-        <div class="admin-brand">${getIcon('car')}<span>DriveJe Academy</span></div>
+        <div class="admin-brand"><img src="/assets/brand/logo-horizontal.png" alt="DriveJe!"><span>Academy</span></div>
         <nav class="admin-nav" aria-label="Academy administration">
           <a href="#bookings-panel">${getIcon('list')} Bookings</a>
           <a href="#capacity-panel">${getIcon('sparkle')} Monthly capacity</a>

@@ -723,3 +723,130 @@ body {
     animation: none;
   }
 }
+
+.admin-brand {
+  gap: 10px;
+}
+
+.admin-brand img {
+  display: block;
+  width: 142px;
+  height: auto;
+}
+
+.admin-brand span {
+  color: var(--secondary);
+  font: 650 11px/1.4 var(--font-display);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.admin-brand-mark img {
+  display: block;
+  width: 180px;
+  height: auto;
+}
+
+.admin-primary-button {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--amber);
+}
+
+.admin-primary-button:hover {
+  background: #262626;
+}
+
+.admin-secondary-button:hover,
+.admin-table-action:hover,
+.admin-logout:hover {
+  background: var(--amber-tint);
+}
+
+.admin-nav a {
+  border-radius: var(--radius-pill);
+}
+
+.admin-metric-card,
+.admin-panel,
+.capacity-card,
+.admin-login-card {
+  border-radius: 24px;
+}
+
+.admin-metric-card strong {
+  font-family: var(--font-display);
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.admin-topbar h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -.04em;
+}
+
+.admin-user {
+  background: var(--amber-tint);
+}
+
+.admin-table-action {
+  border-radius: var(--radius-pill);
+}
+
+.admin-table th {
+  background: var(--bg);
+}
+
+.booking-drawer {
+  border-radius: 24px 0 0 24px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .2);
+}
+
+.admin-login-page {
+  position: relative;
+  overflow: hidden;
+  background: var(--amber);
+}
+
+.admin-login-page::before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(255, 222, 89, .96), rgba(255, 222, 89, .65)), url("/assets/brand/instructor.jpg") center 35% / cover;
+  content: "";
+}
+
+.admin-login-card {
+  position: relative;
+  z-index: 1;
+  box-shadow: var(--shadow-lift);
+}
+
+.admin-login-card h1 {
+  font-weight: 800;
+  letter-spacing: -.03em;
+}
+
+.admin-login-card form .admin-primary-button {
+  min-height: 48px;
+}
+
+@media (max-width: 768px) {
+  .admin-brand img {
+    width: 112px;
+  }
+
+  .admin-brand span {
+    display: none;
+  }
+
+  .booking-drawer {
+    border-radius: 24px 0 0 24px;
+  }
+}
+
+@media (max-width: 520px) {
+  .booking-drawer {
+    border-radius: 0;
+  }
+}

@@ -160,27 +160,31 @@ function renderDetail() {
           <span class="pass-pill">${academy.pass_rate_pct}% pass</span>
           <span class="info-icon" title="Synthetic display statistics">${getIcon('info')}</span>
         </div>
-        <section class="price-panel" aria-label="Package price range">
-          <p class="price-panel-label">Package price range</p>
-          <p class="price-panel-value">${formatMYR(academy.price_min_sen)} – ${formatMYR(academy.price_max_sen)}</p>
-          <p class="price-panel-note">Monthly slot reservation · no payment in this demo</p>
-        </section>
-        <section class="instructors-section" aria-labelledby="instructors-title">
-          <h2 id="instructors-title" class="section-title">Instructors</h2>
-          ${renderInstructors(academy.instructors)}
-        </section>
-        <section class="about-section" aria-labelledby="about-title">
-          <div class="about-tabs" role="tablist" aria-label="Academy information">
-            <button class="about-tab" type="button" role="tab" aria-selected="true">About</button>
-          </div>
-          <h2 id="about-title" class="section-title" hidden>About</h2>
-          <p class="about-text">${escapeHtml(academy.description)}</p>
-        </section>
-        <section class="availability-section" aria-labelledby="availability-title">
-          <h2 id="availability-title" class="section-title">Monthly availability</h2>
-          <div id="availability-content"></div>
-        </section>
-        <div id="booking-form-root"></div>
+        <div class="detail-main">
+          <section class="instructors-section" aria-labelledby="instructors-title">
+            <h2 id="instructors-title" class="section-title">Instructors</h2>
+            ${renderInstructors(academy.instructors)}
+          </section>
+          <section class="about-section" aria-labelledby="about-title">
+            <div class="about-tabs" role="tablist" aria-label="Academy information">
+              <button class="about-tab" type="button" role="tab" aria-selected="true">About</button>
+            </div>
+            <h2 id="about-title" class="section-title" hidden>About</h2>
+            <p class="about-text">${escapeHtml(academy.description)}</p>
+          </section>
+        </div>
+        <aside class="detail-sidebar">
+          <section class="price-panel" aria-label="Package price range">
+            <p class="price-panel-label">Package price range</p>
+            <p class="price-panel-value">${formatMYR(academy.price_min_sen)} – ${formatMYR(academy.price_max_sen)}</p>
+            <p class="price-panel-note">Monthly slot reservation · no payment in this demo</p>
+          </section>
+          <section class="availability-section" aria-labelledby="availability-title">
+            <h2 id="availability-title" class="section-title">Monthly availability</h2>
+            <div id="availability-content"></div>
+          </section>
+          <div id="booking-form-root"></div>
+        </aside>
       </div>
     </article>
   `;

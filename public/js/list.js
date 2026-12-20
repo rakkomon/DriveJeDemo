@@ -23,6 +23,11 @@ if (!root) throw new Error('Missing academy list root');
 root.innerHTML = `
   <section class="list-shell" aria-label="Driving academies">
     <div class="list-top">
+      <div class="list-hero-copy">
+        <p class="hero-eyebrow">MONTHLY SLOT BOOKING</p>
+        <h1>Find your next driving school.</h1>
+        <p>Compare synthetic academies, check real-time monthly capacity, and reserve a slot in a few steps.</p>
+      </div>
       <div class="segment-row">
         <div class="segment-control" aria-label="View mode">
           <button class="segment-button active" type="button" aria-pressed="true">List</button>
@@ -44,6 +49,11 @@ root.innerHTML = `
         </select>
         <span class="location-chevron">${getIcon('chevron')}</span>
       </div>
+      <aside class="hero-note">
+        <strong>Reserve without the guesswork.</strong>
+        <span>Live monthly capacity · no payment in this demo</span>
+      </aside>
+      <div class="road-band" aria-hidden="true"><span class="road-car">${getIcon('car')}</span></div>
     </div>
     <nav id="category-rail" class="category-rail" aria-label="Academy categories">
       ${categories.map((category) => `
@@ -54,7 +64,7 @@ root.innerHTML = `
       `).join('')}
     </nav>
     <div class="content-header">
-      <h1>All Schools</h1>
+      <h2>All Schools</h2>
       <span id="result-count" class="result-count">(…)</span>
     </div>
     <div id="academy-list" class="card-column" aria-live="polite"></div>
